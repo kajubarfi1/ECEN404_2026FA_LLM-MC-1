@@ -1513,9 +1513,28 @@ def start_gui(run):
         import flow_gui
         _, url = flow_gui.serve(flow_gui.Watcher(RUNS, run=run.dir))
         run.log(f"progress page: {url}")
+        return url
     except Exception as e:
         run.log(f"progress page did not start ({type(e).__name__}: {e}); "
                 f"run python3 gui/flow_gui.py --run {os.path.relpath(run.dir, ROOT)}")
+        return None
+
+
+def keep_gui(run, url):
+    """The page is served from this process, so it vanished the moment a run
+    ended and the browser sat on a request that never returned (demo_fault,
+    2026-11-19: COMPLETE in the terminal, "loading" on the page). With a
+    person at the terminal, keep serving until Ctrl-C; a non-interactive
+    caller (tests, a script) still returns at once."""
+    if not url or not sys.stdin.isatty() or os.environ.get("FLOW_GUI_EXIT"):
+        return
+    run.log(f"progress page stays at {url} until Ctrl-C "
+            f"(later: python3 gui/flow_gui.py --run {os.path.relpath(run.dir, ROOT)})")
+    try:
+        while True:
+            time.sleep(3600)
+    except KeyboardInterrupt:
+        pass
 
 
 def main() -> int:
@@ -1633,9 +1652,12 @@ def main() -> int:
         run = Run(run_dir, args)
         run.log(f"run {run.state['run_id']} -> {os.path.relpath(run_dir, ROOT)}")
     if args.gui:
-        start_gui(run)
+        gui_url = start_gui(run)
+    else:
+        gui_url = None
     rc = run_flow(run, args)
     run.log(f"state: {run.state['status']}  ({os.path.relpath(run.state_path, ROOT)})")
+    keep_gui(run, gui_url)
     return rc
 
 

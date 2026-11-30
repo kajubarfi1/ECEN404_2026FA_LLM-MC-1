@@ -4,7 +4,7 @@
 //
 // Interface : cq_enq   (Request descriptors entering the command queue)
 // Block     : cmd_queue
-// Manifest  : runs/golden_full/drop/PHASE3RTL/cmd_queue_manifest.json
+// Manifest  : runs/demo_live/drop/PHASE3RTL/cmd_queue_manifest.json
 // Emits     : one TXN line per completed transaction, consumed by
 //             Validation/txn/trace_extract.py -> observed.jsonl -> scoreboard.
 //

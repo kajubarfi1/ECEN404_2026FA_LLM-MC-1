@@ -356,9 +356,12 @@ You can then supply a saved specification to a full run with
 Add `--gui` to any `flow.py` command to open a live progress page in your
 browser. It shows each stage of the flow, and for the backend a progress bar
 with the current OpenROAD step, an estimate of the time left, and a drawing
-of the chip that builds up as placement, clock tree and routing finish. To
-watch a run that is already going (or one that has ended), run the page on
-its own in a second terminal:
+of the chip that builds up as placement, clock tree and routing finish. The
+page is served from the `flow.py` process, so when the run ends it stays up
+until you press Ctrl-C in that terminal (as of 2026-11-19; before, it went
+away with the run and the browser sat on "loading"). To watch a run that is
+already going (or one that has ended), run the page on its own in a second
+terminal:
 
 ```bash
 python3 gui/flow_gui.py                     # follows the newest run

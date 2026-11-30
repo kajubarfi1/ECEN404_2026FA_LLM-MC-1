@@ -135,6 +135,29 @@ def bind_subset(blocks, work):
     return dest, files
 
 
+def sim_outcome(res, timeout):
+    """Why a remote simulation produced no verdict, or None when it ran to
+    the end. `res` is CadenceSSHAgent.run_sim's result: exit_code 124 is the
+    remote `timeout` guard (xrun was still running at `timeout` s: a licence
+    wait, an srun still queued for a node and a slow node all look like
+    this), timed_out is the SSH channel giving up with no exit status at
+    all, and a non-zero exit with nothing on stdout means srun itself
+    failed before xrun printed a line. The stderr tail carries srun's own
+    words ("job N queued and waiting for resources", "error: ...")."""
+    err = (res.get("stderr") or "").strip()
+    tail = " | ".join(l.strip() for l in err.splitlines()[-3:]) if err else ""
+    suffix = f"; srun stderr: {tail[:240]}" if tail else ""
+    if res.get("timed_out"):
+        return (f"the SSH channel gave up after {timeout + 30} s with no exit status "
+                f"(the remote guard did not fire first){suffix}")
+    code = res.get("exit_code")
+    if code == 124:
+        return (f"killed by the remote timeout guard at {timeout} s; xrun had not finished "
+                f"(licence wait, srun queued, or a slow node){suffix}")
+    if code not in (0, None) and not (res.get("stdout") or "").strip():
+        return f"srun exited {code} before xrun printed anything{suffix}"
+    return None
+
 def stage_jobs(path_def, catalog):
     """(name, kind, model_path) per stage, using the same stage machinery the
     structural chain check uses — one source of truth for what each stage
@@ -575,6 +598,17 @@ def main() -> int:
         with open(log_path, "w") as f:
             f.write(stdout)
         print(f"  log -> {os.path.relpath(log_path, ROOT)}")
+        ended = sim_outcome(res, args.timeout)
+        if ended:
+            # Nothing below can judge a run that never finished; say why,
+            # here and in the log, because the only other trace of it was
+            # srun's stderr, which was dropped (11-17: 20 random runs
+            # INCOMPLETE on another machine and no line said what killed them).
+            print(f"\n  SIM DID NOT FINISH: {ended}")
+            with open(log_path, "a") as f:
+                f.write(f"\n# SIM DID NOT FINISH: {ended}\n")
+                if res.get("stderr"):
+                    f.write("# srun stderr:\n" + res["stderr"].strip() + "\n")
 
     # *E,ASRTST is a runtime assertion failure — evidence about the design,
     # not a broken build. Everything else with *E/*F stops the run.

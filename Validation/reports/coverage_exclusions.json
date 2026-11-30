@@ -53,7 +53,7 @@
       "uncovered_toggle_bits": 170,
       "excluded_approved": 151,
       "excluded_proposed": 0,
-      "measured_percent": 82.3,
+      "measured_percent": 82.4,
       "adjusted_percent": 95.7,
       "adjusted_if_proposed_approved_percent": 95.7
     },
@@ -82,12 +82,12 @@
       "adjusted_if_proposed_approved_percent": 90.7
     },
     "u_wb_port": {
-      "uncovered_toggle_bits": 66,
+      "uncovered_toggle_bits": 2,
       "excluded_approved": 1,
       "excluded_proposed": 0,
-      "measured_percent": 94.6,
-      "adjusted_percent": 94.7,
-      "adjusted_if_proposed_approved_percent": 94.7
+      "measured_percent": 99.8,
+      "adjusted_percent": 99.9,
+      "adjusted_if_proposed_approved_percent": 99.9
     }
   },
   "exclusions": [
@@ -920,11 +920,11 @@
     "spec_design_id": "ddr3_mc_core_v2"
   },
   "design": {
-    "covered": 7693,
-    "total": 8689,
+    "covered": 7698,
+    "total": 8630,
     "excluded_approved": 658,
-    "measured_percent": 88.5,
-    "adjusted_percent": 95.8,
+    "measured_percent": 89.2,
+    "adjusted_percent": 96.6,
     "instances_applied": [
       "addr_decoder",
       "bank_tracker",

@@ -3,15 +3,15 @@
 
 Host: n03-poseidon.olympus.ece.tamu.edu
 
-Report date: Sun 15 Nov 2026 19:36:30 CST
+Report date: Thu 19 Nov 2026 12:14:17 CST
 
 Report options: -detail -metrics block:expression:toggle -out /home/ugrads/j/jacobz/cov_uncov_u_wb_port.txt -inst chain_harness.u_wb_port -uncovered -source on -overwrite
 
 Coverage database path: /home/ugrads/j/jacobz/cov_merged_paths
 
-Coverage model files: /home/ugrads/j/jacobz/cov_merged_paths/icc_120c4431_60624260.ucm
+Coverage model files: /home/ugrads/j/jacobz/cov_merged_paths/icc_04d2d603_1d336d18.ucm
 
-Coverage data files: /home/ugrads/j/jacobz/cov_merged_paths/icc_120c4431_60624260.ucd
+Coverage data files: /home/ugrads/j/jacobz/cov_merged_paths/icc_04d2d603_1d336d18.ucd
 
 CCF files:  /home/ugrads/j/jacobz/cadence_agent_work/runs/path_01_write_cmd/cov_conf.ccf
     // Xcelium coverage configuration for the DDR3 validation subsystem.
@@ -79,7 +79,7 @@ CCF files:  /home/ugrads/j/jacobz/cadence_agent_work/runs/path_01_write_cmd/cov_
     
 
 
-Coverage database date: Sun 15 Nov 2026 19:32:42 CST
+Coverage database date: Tue 17 Nov 2026 16:32:09 CST
 
 *** There were no refinement files applied ***
 
@@ -130,77 +130,13 @@ Uncovered Toggle Detail Report, Instance Based
 Instance name: chain_harness.u_wb_port
 Type name: wb_port#(32'h00000020,32'h0000001d,32'h00000004,32'h00000004,32'h00000008,32'h00000010,32'h00000004,32'h00000010,32'h00000004,32'h00000004,32'h00000010,32'h00000020,32'h00000005,3'h0,3'h1,3'h2,3'h7,2'h0,4)
 File name: /home/ugrads/j/jacobz/cadence_agent_work/runs/path_01_write_cmd/wb_port.sv
-Number of uncovered signal bits: 66 of 972
+Number of uncovered signal bits: 2 of 908
 Number of unreachable signal bits: 0
-Number of signal bits partially toggled(rise): 1 of 972
-Number of signal bits partially toggled(fall): 0 of 972
+Number of signal bits partially toggled(rise): 1 of 908
+Number of signal bits partially toggled(fall): 0 of 908
 
 Hit(Full)  Hit(Rise)  Hit(Fall)  Signal                    
 -----------------------------------------------------------
 0          1          0          rst_n                     
-0          0          0          tag_mem[15][0]            
-0          0          0          tag_mem[15][1]            
-0          0          0          tag_mem[15][2]            
-0          0          0          tag_mem[15][3]            
-0          0          0          tag_mem[14][0]            
-0          0          0          tag_mem[14][1]            
-0          0          0          tag_mem[14][2]            
-0          0          0          tag_mem[14][3]            
-0          0          0          tag_mem[13][0]            
-0          0          0          tag_mem[13][1]            
-0          0          0          tag_mem[13][2]            
-0          0          0          tag_mem[13][3]            
-0          0          0          tag_mem[12][0]            
-0          0          0          tag_mem[12][1]            
-0          0          0          tag_mem[12][2]            
-0          0          0          tag_mem[12][3]            
-0          0          0          tag_mem[11][0]            
-0          0          0          tag_mem[11][1]            
-0          0          0          tag_mem[11][2]            
-0          0          0          tag_mem[11][3]            
-0          0          0          tag_mem[10][0]            
-0          0          0          tag_mem[10][1]            
-0          0          0          tag_mem[10][2]            
-0          0          0          tag_mem[10][3]            
-0          0          0          tag_mem[9][0]             
-0          0          0          tag_mem[9][1]             
-0          0          0          tag_mem[9][2]             
-0          0          0          tag_mem[9][3]             
-0          0          0          tag_mem[8][0]             
-0          0          0          tag_mem[8][1]             
-0          0          0          tag_mem[8][2]             
-0          0          0          tag_mem[8][3]             
-0          0          0          tag_mem[7][0]             
-0          0          0          tag_mem[7][1]             
-0          0          0          tag_mem[7][2]             
-0          0          0          tag_mem[7][3]             
-0          0          0          tag_mem[6][0]             
-0          0          0          tag_mem[6][1]             
-0          0          0          tag_mem[6][2]             
-0          0          0          tag_mem[6][3]             
-0          0          0          tag_mem[5][0]             
-0          0          0          tag_mem[5][1]             
-0          0          0          tag_mem[5][2]             
-0          0          0          tag_mem[5][3]             
-0          0          0          tag_mem[4][0]             
-0          0          0          tag_mem[4][1]             
-0          0          0          tag_mem[4][2]             
-0          0          0          tag_mem[4][3]             
-0          0          0          tag_mem[3][0]             
-0          0          0          tag_mem[3][1]             
-0          0          0          tag_mem[3][2]             
-0          0          0          tag_mem[3][3]             
-0          0          0          tag_mem[2][0]             
-0          0          0          tag_mem[2][1]             
-0          0          0          tag_mem[2][2]             
-0          0          0          tag_mem[2][3]             
-0          0          0          tag_mem[1][0]             
-0          0          0          tag_mem[1][1]             
-0          0          0          tag_mem[1][2]             
-0          0          0          tag_mem[1][3]             
-0          0          0          tag_mem[0][0]             
-0          0          0          tag_mem[0][1]             
-0          0          0          tag_mem[0][2]             
-0          0          0          tag_mem[0][3]             
 0          0          0          burst_cnt[3]              
 

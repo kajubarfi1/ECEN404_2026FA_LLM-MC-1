@@ -10,7 +10,10 @@ user parameters (eventually plain English) → microarchitecture spec → RTL + 
 → validation/lint/sim → backend synthesis → GDSII layout, self-validated at every stage.
 
 ## Repo layout
-- `Frontend/` — Lehana's subsystem (RTL generation). See `Frontend/Agents/`.
+- `Frontend2/` — Lehana's subsystem (RTL generation): `scripts/Phase{1..4}/`,
+  `scripts/Microarch/`, `scripts/generate_top.py`, and the current RTL drop in
+  `OutputFolders/`. (The original `Frontend/` tree — LLM agents, demo and
+  failed-attempt logs — was removed on 2026-11-30; it is in git history.)
 - `backend/` — Dawson's subsystem (RTL → GDSII via OpenROAD). Early-stage (`intake_agent.py`).
 - `Validation/` — Jacob's subsystem (reference model, testbench/vector generation, sim,
   failure triage). Separate from Frontend's own per-phase validation agents.
@@ -64,9 +67,8 @@ Known inconsistencies across the 4 LLM agents (candidates for a shared base clas
 - No prompt caching, no structured/tool-use output (regex code-fence extraction
   instead) — both are open optimization opportunities.
 
-`Frontend/main.py` is currently a stub. `Frontend/userinterface.html` is the actual
-working terminal-style UI referenced in the ECEN 403 deck (spec path + output folder
-fields only — no per-parameter inputs yet).
+The working UI is `gui/` (`flow_gui.py`, `flow_terminal.py`, `index.html`); the old
+`Frontend/userinterface.html` and the `Frontend/main.py` stub are gone with that tree.
 
 ## Microarchitecture spec synthesis agent — status
 **This section used to say "no code anywhere does this" — that's now stale.** Items

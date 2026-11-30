@@ -1,6 +1,6 @@
 {
   "$schema": "validation-code-coverage/1",
-  "generated_utc": "2026-11-16T01:36:17.077830Z",
+  "generated_utc": "2026-11-19T18:14:05.141588Z",
   "runs": [
     "/home/ugrads/j/jacobz/cadence_agent_work/runs/path_01_write_cmd/cov_work/scope/path_01_write_cmd",
     "/home/ugrads/j/jacobz/cadence_agent_work/runs/path_02_read_cmd/cov_work/scope/path_02_read_cmd",
@@ -53,12 +53,12 @@
     "~/cadence_agent_work/runs/*/cov_work/scope/*",
     "~/cadence_agent_work/runs/crv2_s*/*/cov_work/scope/*"
   ],
-  "since": "2026-11-15T19:31:23",
+  "since": "2026-11-19T12:10:49",
   "merge": "imc merge -initial_model union_all",
   "design_total": {
-    "covered": 7693,
-    "total": 8689,
-    "percent": 88.54
+    "covered": 7698,
+    "total": 8630,
+    "percent": 89.2
   },
   "per_module": {
     "addr_decoder": {
@@ -92,9 +92,9 @@
       "percent": 85.05
     },
     "data_path": {
-      "covered": 889,
-      "total": 1080,
-      "percent": 82.31
+      "covered": 894,
+      "total": 1085,
+      "percent": 82.4
     },
     "init_fsm": {
       "covered": 183,
@@ -113,8 +113,8 @@
     },
     "wb_port": {
       "covered": 1161,
-      "total": 1227,
-      "percent": 94.62
+      "total": 1163,
+      "percent": 99.83
     }
   },
   "testbench_excluded": [

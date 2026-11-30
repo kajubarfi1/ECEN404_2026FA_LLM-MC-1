@@ -78,6 +78,42 @@ RANDOM_PATHS = ["path_03_read_return", "path_04_scheduler_bank_loop", "path_07_b
 OUTBOX_DIR = os.environ.get("VALIDATION_OUTBOX") or os.path.join(ROOT, "Validation", "findings", "outbox")
 
 
+
+# A random run that ended without a verdict is removed from the report tree
+# (nothing of it may be judged or merged), but not before its logs are moved
+# aside: on 11-17 twenty of them were discarded on another machine and no
+# line survived to say whether Olympus queued them, a licence was missing or
+# the sims were slow.
+NOT_RUN_CLUES = ("SIM DID NOT FINISH", "RUN FAILED", "ssh connect attempt", "srun: error",
+                 "srun: job", "LICNOT", "icense", "COMPILE/ELABORATION ERRORS",
+                 "channel timeout", "Traceback")
+
+
+def why_not_run(text):
+    """The most telling line of a run_path log that ended without a verdict."""
+    lines = [l.strip() for l in text.splitlines() if l.strip()]
+    for l in reversed(lines):
+        if any(c in l for c in NOT_RUN_CLUES):
+            return l[:220]
+    return lines[-1][:220] if lines else "run_path printed nothing"
+
+
+def keep_not_run_logs(run_dir, keep_dir, key):
+    """Move run_path.log and the sim log of `run_dir` into keep_dir as
+    <key>.run_path.log / <key>.sim.log; return the clue line, or None when
+    there was no run_path log to keep."""
+    lp = os.path.join(run_dir, "run_path.log")
+    if not os.path.exists(lp):
+        return None
+    os.makedirs(keep_dir, exist_ok=True)
+    dst = os.path.join(keep_dir, f"{key}.run_path.log")
+    shutil.move(lp, dst)
+    for sl in glob.glob(os.path.join(run_dir, "*_sim.log")):
+        shutil.move(sl, os.path.join(keep_dir, f"{key}.sim.log"))
+    with open(dst) as f:
+        return f"{why_not_run(f.read())}  (log kept: {os.path.relpath(dst, ROOT)})"
+
+
 def sh(cmd, log=None, check=True, timeout=None):
     r = subprocess.run(_py(cmd), shell=True, cwd=ROOT, capture_output=True,
                        text=True, timeout=timeout)
@@ -772,8 +808,12 @@ def main() -> int:
         r_fail = sum(1 for v in rverd.values() if v == "FAIL")
         not_run = sorted(f"{p}_s{s}" for (p, s), v in rverd.items() if v not in ("PASS", "FAIL"))
         print(f"    random pass={r_pass} fail={r_fail} error={len(not_run)}")
-        for k in not_run:        # no verdict: nothing of it may be judged or merged
-            shutil.rmtree(os.path.join(rand_root, k), ignore_errors=True)
+        for k in not_run:        # no verdict: nothing of it may be judged or merged,
+            d = os.path.join(rand_root, k)   # but its logs say why it has none
+            why = keep_not_run_logs(d, os.path.join(rand_root, "not_run"), k)
+            if why:
+                print(f"      {k}: {why}")
+            shutil.rmtree(d, ignore_errors=True)
         if not_run:
             print(f"    {len(not_run)} random run(s) without a verdict were removed: "
                   f"{', '.join(not_run)} (not a verdict on the drop; the directed suite is the gate)")

@@ -1,0 +1,87 @@
+{
+  "$schema": "validation-path-run/1",
+  "path": "path_09_init_to_refresh",
+  "strategy": "invariant",
+  "verdict": "pass",
+  "timestamp": "2026-11-17T16:32:23.955073",
+  "blocks": [
+    "config_regs",
+    "init_fsm",
+    "refresh_ctrl"
+  ],
+  "sequence": null,
+  "stimulus_generator": null,
+  "autonomous": true,
+  "window_cycles": 180000,
+  "coverage_collected": true,
+  "rtl_drop": {
+    "git_head": "3b619567aa2f",
+    "drop_id": "3b619567aa2f",
+    "design_id": "e7551583c51d",
+    "blocks_used": [
+      "config_regs",
+      "init_fsm",
+      "refresh_ctrl"
+    ],
+    "validated_at": "11e356f",
+    "frontend_commits": {
+      "config_regs": "11e356f54e29d57e92eea8d60703c102e64a5789",
+      "init_fsm": "11e356f54e29d57e92eea8d60703c102e64a5789",
+      "refresh_ctrl": "11e356f54e29d57e92eea8d60703c102e64a5789"
+    },
+    "roots": [
+      "runs/20261117-160050-llmmc_microarchitectures/drop"
+    ],
+    "blocks": {
+      "config_regs": {
+        "rtl": "runs/20261117-160050-llmmc_microarchitectures/drop/PHASE1RTL/config_regs.sv",
+        "manifest": "runs/20261117-160050-llmmc_microarchitectures/drop/PHASE1RTL/config_regs_manifest.json",
+        "spec_revision": "golden_ddr3_1600k_x8_2lane_1rank"
+      },
+      "init_fsm": {
+        "rtl": "runs/20261117-160050-llmmc_microarchitectures/drop/PHASE1RTL/init_fsm.sv",
+        "manifest": "runs/20261117-160050-llmmc_microarchitectures/drop/PHASE1RTL/init_fsm_manifest.json",
+        "spec_revision": "golden_ddr3_1600k_x8_2lane_1rank"
+      },
+      "refresh_ctrl": {
+        "rtl": "runs/20261117-160050-llmmc_microarchitectures/drop/PHASE2RTL/refresh_ctrl.sv",
+        "manifest": "runs/20261117-160050-llmmc_microarchitectures/drop/PHASE2RTL/refresh_ctrl_manifest.json",
+        "spec_revision": "golden_ddr3_1600k_x8_2lane_1rank"
+      }
+    },
+    "shipped_spec": {
+      "path": "runs/20261117-160050-llmmc_microarchitectures/drop/generated_spec.json",
+      "revision": "golden_ddr3_1600k_x8_2lane_1rank"
+    },
+    "netlists": {}
+  },
+  "stages": [
+    {
+      "stage": "init_fsm",
+      "kind": "autonomous",
+      "model": null,
+      "scope": "init_fsm",
+      "verdict": "sva",
+      "note": "time-driven stage; pacing owned by SVA; no assertion fired"
+    },
+    {
+      "stage": "refresh_ctrl",
+      "kind": "autonomous",
+      "model": null,
+      "scope": "refresh_ctrl",
+      "verdict": "sva",
+      "note": "time-driven stage; pacing owned by SVA; no assertion fired"
+    },
+    {
+      "stage": "(path-level)",
+      "kind": "invariant",
+      "model": "/Users/jacob/Capstone/ecen403-llm-mc-1/Validation/predictors/path_09_init_to_refresh_checker.py",
+      "scope": "path_09_init_to_refresh",
+      "verdict": "pass",
+      "summary": "scope=path_09_init_to_refresh  strategy=invariant  status=pass  (89 transactions, no rule broken)",
+      "detail": []
+    }
+  ],
+  "log": "runs/20261117-160050-llmmc_microarchitectures/validation/reports/path_09_init_to_refresh_sim.log",
+  "observed_trace": "runs/20261117-160050-llmmc_microarchitectures/validation/reports/path_09_init_to_refresh_observed.jsonl"
+}

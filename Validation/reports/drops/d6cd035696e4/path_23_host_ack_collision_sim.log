@@ -1,0 +1,2449 @@
+TOOL:	xrun	24.03-s013: Started on Nov 19, 2026 at 11:17:27 CST
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xrun: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+xrun: 24.03-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+*WARNING* X Window Display Initialization failure
+*WARNING* (DISPLAY "")
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xrun: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xrun: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xrun: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xrun: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xrun: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+DEFINE std       ./STD
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xmvlog: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xmvlog: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+file: addr_decoder.sv
+	module worklib.addr_decoder:sv
+		errors: 0, warnings: 0
+file: bank_tracker.sv
+	module worklib.bank_tracker:sv
+		errors: 0, warnings: 0
+file: cmd_gen.sv
+	module worklib.cmd_gen:sv
+		errors: 0, warnings: 0
+file: cmd_queue.sv
+	module worklib.cmd_queue:sv
+		errors: 0, warnings: 0
+file: config_regs.sv
+	module worklib.config_regs:sv
+		errors: 0, warnings: 0
+file: data_path.sv
+	module worklib.data_path:sv
+		errors: 0, warnings: 0
+file: refresh_ctrl.sv
+	module worklib.refresh_ctrl:sv
+		errors: 0, warnings: 0
+file: scheduler.sv
+	module worklib.scheduler:sv
+		errors: 0, warnings: 0
+file: wb_port.sv
+	module worklib.wb_port:sv
+		errors: 0, warnings: 0
+file: dram_stub.sv
+	module worklib.dram_stub:sv
+		errors: 0, warnings: 0
+file: seq_driver.sv
+	module worklib.seq_driver:sv
+		errors: 0, warnings: 0
+file: chain_harness.sv
+	module worklib.chain_harness:sv
+		errors: 0, warnings: 0
+file: chain_monitors_bind.sv
+file: cfg_refresh_monitor.sv
+	module worklib.cfg_refresh_monitor:sv
+		errors: 0, warnings: 0
+file: cfg_timing_monitor.sv
+	module worklib.cfg_timing_monitor:sv
+		errors: 0, warnings: 0
+file: cq_deq_monitor.sv
+	module worklib.cq_deq_monitor:sv
+		errors: 0, warnings: 0
+file: cq_enq_monitor.sv
+	module worklib.cq_enq_monitor:sv
+		errors: 0, warnings: 0
+file: csr_monitor.sv
+	module worklib.csr_monitor:sv
+		errors: 0, warnings: 0
+file: csr_rsp_monitor.sv
+	module worklib.csr_rsp_monitor:sv
+		errors: 0, warnings: 0
+file: csr_sts_level_monitor.sv
+	module worklib.csr_sts_level_monitor:sv
+		errors: 0, warnings: 0
+file: csr_sts_monitor.sv
+	module worklib.csr_sts_monitor:sv
+		errors: 0, warnings: 0
+file: ddr_cmd_monitor.sv
+	module worklib.ddr_cmd_monitor:sv
+		errors: 0, warnings: 0
+file: ddr_rd_beat_monitor.sv
+	module worklib.ddr_rd_beat_monitor:sv
+		errors: 0, warnings: 0
+file: ddr_wr_beat_monitor.sv
+	module worklib.ddr_wr_beat_monitor:sv
+		errors: 0, warnings: 0
+file: dp_cmd_monitor.sv
+	module worklib.dp_cmd_monitor:sv
+		errors: 0, warnings: 0
+file: dp_rd_rsp_monitor.sv
+	module worklib.dp_rd_rsp_monitor:sv
+		errors: 0, warnings: 0
+file: dp_wr_monitor.sv
+	module worklib.dp_wr_monitor:sv
+		errors: 0, warnings: 0
+file: refresh_ack_monitor.sv
+	module worklib.refresh_ack_monitor:sv
+		errors: 0, warnings: 0
+file: refresh_level_monitor.sv
+	module worklib.refresh_level_monitor:sv
+		errors: 0, warnings: 0
+file: refresh_req_monitor.sv
+	module worklib.refresh_req_monitor:sv
+		errors: 0, warnings: 0
+file: req_monitor.sv
+	module worklib.req_monitor:sv
+		errors: 0, warnings: 0
+file: sched_cmd_monitor.sv
+	module worklib.sched_cmd_monitor:sv
+		errors: 0, warnings: 0
+file: sched_deq_monitor.sv
+	module worklib.sched_deq_monitor:sv
+		errors: 0, warnings: 0
+file: sched_in_monitor.sv
+	module worklib.sched_in_monitor:sv
+		errors: 0, warnings: 0
+file: wb_monitor.sv
+	module worklib.wb_monitor:sv
+		errors: 0, warnings: 0
+file: wb_rsp_monitor.sv
+	module worklib.wb_rsp_monitor:sv
+		errors: 0, warnings: 0
+file: bank_tracker_fcov.sv
+	module worklib.bank_tracker_fcov:sv
+		errors: 0, warnings: 0
+file: bank_tracker_fcov_bind.sv
+file: cmd_gen_coverage.sv
+	module worklib.cmd_gen_coverage:sv
+		errors: 0, warnings: 0
+file: cmd_gen_coverage_bind.sv
+file: cmd_gen_sva.sv
+	module worklib.cmd_gen_sva:sv
+		errors: 0, warnings: 0
+file: cmd_gen_sva_bind.sv
+file: cmd_queue_fcov.sv
+	module worklib.cmd_queue_fcov:sv
+		errors: 0, warnings: 0
+file: cmd_queue_fcov_bind.sv
+file: config_regs_fcov.sv
+	module worklib.config_regs_fcov:sv
+		errors: 0, warnings: 0
+file: config_regs_fcov_bind.sv
+file: data_path_fcov.sv
+	module worklib.data_path_fcov:sv
+		errors: 0, warnings: 0
+file: data_path_fcov_bind.sv
+file: refresh_ctrl_fcov.sv
+	module worklib.refresh_ctrl_fcov:sv
+		errors: 0, warnings: 0
+file: refresh_ctrl_fcov_bind.sv
+file: scheduler_fcov.sv
+	module worklib.scheduler_fcov:sv
+		errors: 0, warnings: 0
+file: scheduler_fcov_bind.sv
+file: scheduler_order_sva.sv
+	module worklib.scheduler_order_sva:sv
+		errors: 0, warnings: 0
+file: scheduler_order_sva_bind.sv
+file: wb_port_order_sva.sv
+	module worklib.wb_port_order_sva:sv
+		errors: 0, warnings: 0
+file: wb_port_order_sva_bind.sv
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 16
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xrun: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xrun: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xrun: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+DEFINE std       ./STD
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xmelab: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xmelab: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+	Elaborating the design hierarchy:
+xmelab: *N,CGNSWA: (File: ./cov_conf.ccf, Line: 6): A covergroup is not (de)selected with the "-all" option of the (de)select_coverage command. Use the coverage metric "-covergroup" with the (de)select_coverage command to (de)select a covergroup.
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		$unit_0x007516de
+		chain_harness
+
+	Extracting FSMs for coverage:
+		worklib.addr_decoder
+		worklib.bank_tracker
+		worklib.cmd_gen_coverage
+		worklib.cmd_gen_sva
+		worklib.cmd_gen
+		worklib.cmd_queue
+		worklib.config_regs
+		worklib.data_path
+			FSM extracted for state register wr_state
+			FSM extracted for state register rd_state
+		worklib.refresh_ctrl
+		worklib.scheduler_order_sva
+		worklib.scheduler
+		worklib.wb_port_order_sva
+		worklib.wb_port
+	Total FSMs extracted = 2
+xmelab: *W,ICFNFR: Module "*_txn_harness", specified on line 17 of file "./cov_conf.ccf", not found in the design.
+xmelab: *W,ICFNFR: Module "*_tb", specified on line 21 of file "./cov_conf.ccf", not found in the design.
+xmelab: *W,COVSCE: Expression coverage is supported for expressions with static cast as a default configuration. To continue merging older databases, use the "set_backward_compat -disable_static_cast" backward compatibility command in the coverage configuration file. This command disables the support of expression coverage with static cast.
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+	Generating native compiled code:
+DEFINE std       ./STD
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xmvlog_cg: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xmvlog_cg: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+		worklib.dram_stub:sv <0x6349131e>
+			streams:   3, words:  7537
+		worklib.wb_port_order_sva:sv <0x092d79eb>
+			streams:  28, words: 17718
+		worklib.wb_rsp_monitor:sv <0x2a662f02>
+			streams:   4, words:  3426
+		worklib.wb_monitor:sv <0x25cc96a6>
+			streams:   2, words:  3813
+		worklib.req_monitor:sv <0x0b6c20bd>
+			streams:   2, words:  2460
+		worklib.scheduler_order_sva:sv <0x64827216>
+			streams:  18, words:  9906
+		worklib.scheduler_fcov:sv <0x1b4b1b9b>
+			streams:   7, words:  4507
+		worklib.sched_deq_monitor:sv <0x780c1533>
+			streams:   2, words:  1543
+		worklib.sched_cmd_monitor:sv <0x265eb0d3>
+			streams:   2, words:  2668
+		worklib.refresh_ctrl_fcov:sv <0x09bd7174>
+			streams:   4, words:  1993
+		worklib.refresh_req_monitor:sv <0x73692111>
+			streams:   3, words:  2241
+		worklib.refresh_level_monitor:sv <0x237c298d>
+			streams:   3, words:  2531
+		worklib.refresh_ack_monitor:sv <0x40cdef5f>
+			streams:   2, words:  1543
+		worklib.data_path_fcov:sv <0x47606a78>
+			streams:   4, words:  2329
+		worklib.dp_wr_monitor:sv <0x562f8ac8>
+			streams:   2, words:  2010
+		worklib.dp_rd_rsp_monitor:sv <0x02fac709>
+			streams:   2, words:  1768
+		worklib.dp_cmd_monitor:sv <0x5458f68e>
+			streams:   2, words:  2452
+		worklib.ddr_wr_beat_monitor:sv <0x2661f74c>
+			streams:   2, words:  1768
+		worklib.ddr_rd_beat_monitor:sv <0x46d3a4b3>
+			streams:   2, words:  1543
+		worklib.config_regs_fcov:sv <0x67a20e8d>
+			streams:  10, words: 13585
+		worklib.csr_sts_level_monitor:sv <0x74fcd1df>
+			streams:   3, words:  5328
+		worklib.csr_sts_monitor:sv <0x7ca3bf9b>
+			streams:   2, words:  2016
+		worklib.csr_rsp_monitor:sv <0x6ba815f0>
+			streams:   2, words:  3103
+		worklib.csr_monitor:sv <0x71604349>
+			streams:   2, words:  2653
+		worklib.cfg_timing_monitor:sv <0x2aba8c3a>
+			streams:   3, words:  5065
+		worklib.cfg_refresh_monitor:sv <0x6b3bf354>
+			streams:   3, words:  3291
+		worklib.cmd_queue_fcov:sv <0x2dd875bf>
+			streams:   4, words:  1898
+		worklib.cq_enq_monitor:sv <0x210d4076>
+			streams:   2, words:  2235
+		worklib.cq_deq_monitor:sv <0x7149e40c>
+			streams:   2, words:  1543
+		worklib.cmd_gen_coverage:sv <0x11f41290>
+			streams:  25, words: 45759
+		worklib.sched_in_monitor:sv <0x79e35788>
+			streams:   2, words:  2668
+		worklib.ddr_cmd_monitor:sv <0x7395a22b>
+			streams:   2, words:  2037
+		worklib.bank_tracker_fcov:sv <0x3ae83027>
+			streams:   4, words:  2393
+		worklib.addr_decoder:sv <0x203b63e7>
+			streams:   2, words:  1259
+		worklib.seq_driver:sv <0x5921f86d>
+			streams:   9, words: 12870
+		worklib.chain_harness:sv <0x39b3fcfe>
+			streams: 251, words: 67791
+		worklib.bank_tracker:sv <0x155e100e>
+			streams:  37, words: 49233
+		worklib.config_regs:sv <0x3388a63f>
+			streams:  64, words: 58855
+		worklib.cmd_queue:sv <0x7bbecd71>
+			streams:  24, words: 38382
+		worklib.cmd_gen:sv <0x6eda6dd2>
+			streams:  19, words: 19688
+		worklib.data_path:sv <0x423270ad>
+			streams: 122, words: 104275
+		worklib.refresh_ctrl:sv <0x1b83d025>
+			streams:  23, words: 12923
+		worklib.wb_port:sv <0x53d3b5cc>
+			streams: 115, words: 87613
+		worklib.scheduler:sv <0x1cbeadd8>
+			streams: 100, words: 127685
+		worklib.cmd_gen_sva:sv <0x1cadaa71>
+			streams: 333, words: 140663
+		worklib.\$unit_0x007516de :compilation_unit <0x26bcf15a>
+			streams:   0, words:     0
+  int HOST_002_wp, HOST_002_rp;
+                |
+xmelab: *W,COVUTA (./wb_port_order_sva.sv,44|16): Toggle coverage is not supported for SystemVerilog integer, real array, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+xmelab: *W,COVNOEN: By default, toggle coverage is not supported for systemverilog static arrays of enumerated nets and variables. To enable toggle coverage of these objects, specify the 'set_toggle_scoring -sv_enum enable_mda' command in the coverage configuration file.
+	Building instance specific data structures.
+xmelab: *W,CGPIDF: Covergroup "per_instance" option , by default, is set as 0.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                       Instances  Unique
+		Modules:                      45      45
+		Registers:                 1,038   1,059
+		Scalar wires:                306       -
+		Vectored wires:              364       -
+		Named events:                 35      35
+		Always blocks:               405     398
+		Initial blocks:               95      95
+		Cont. assignments:           159     227
+		Pseudo assignments:          306       -
+		Assertions:                   54      54
+		Covergroup Instances:          0      11
+		Compilation units:             1       1
+		SV Class declarations:        21      21
+		SV Class specializations:     21      21
+		Process Clocks:              126      30
+		Simulation timescale:        1ps
+	Writing initial simulation snapshot: worklib.chain_harness:sv
+DEFINE std       ./STD
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xmsim: *W,DLCPTH (/opt/coe/cadence/XCELIUM240/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/opt/coe/cadence/XCELIUM240/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+SOFTINCLUDE $SYSTEM_CDS_LIB_DIR/cds.lib
+|
+xmsim: *W,DLCVAR (/home/ugrads/j/jacobz/cds.lib,1): cds.lib Invalid environment variable ''.
+Loading snapshot worklib.chain_harness:sv .................... Done
+xcelium> source /opt/coe/cadence/XCELIUM240/tools/xcelium/files/xmsimrc
+xcelium> run
+TXN wb_rsp reset t=0
+TXN wb reset t=0
+TXN req reset t=0
+TXN sched_deq reset t=0
+TXN sched_cmd reset t=0
+TXN refresh_req reset t=0
+TXN refresh_level reset t=0
+TXN refresh_ack reset t=0
+TXN dp_wr reset t=0
+TXN dp_rd_rsp reset t=0
+TXN dp_cmd reset t=0
+TXN ddr_wr_beat reset t=0
+TXN ddr_rd_beat reset t=0
+TXN csr_sts_level reset t=0
+TXN csr_sts reset t=0
+TXN csr_rsp reset t=0
+TXN csr reset t=0
+TXN cfg_timing reset t=0
+TXN cfg_refresh reset t=0
+TXN cq_enq reset t=0
+TXN cq_deq reset t=0
+TXN sched_in reset t=0
+TXN ddr_cmd reset t=0
+TXN wb read t=38000 addr=400 bte=0 cti=0
+TXN req request t=39000 addr=400 aux=0 data=0 mask=0 we=0
+TXN cq_enq enqueue t=39000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=54000 aux=0 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=54000 aux=0 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=59000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=129000 idx=0
+TXN sched_cmd command t=129000 aux=0 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=129000 idx=0
+TXN sched_in command t=129000 aux=0 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=134000 aux=0
+TXN ddr_cmd command t=134000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=154000 data=fdff
+TXN ddr_rd_beat beat t=159000 data=a585
+TXN wb_rsp read_data t=174000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=174000 aux=0 data=a585fdff
+TXN wb read t=1688000 addr=400 bte=0 cti=0
+TXN req request t=1689000 addr=400 aux=1 data=0 mask=0 we=0
+TXN cq_enq enqueue t=1689000 bank=0 col=200 row=0 we=0
+TXN wb write t=1703000 addr=8000100 bte=0 cti=0 data=a5a50002 sel=f
+TXN req request t=1704000 addr=8000100 aux=0 data=a5a50002 mask=f we=1
+TXN sched_deq grant t=1704000 idx=0
+TXN sched_cmd command t=1704000 aux=1 bank=0 col=200 row=0 type=2 we=0
+TXN dp_wr write t=1704000 aux=0 data=a5a50002 mask=f
+TXN cq_enq enqueue t=1704000 bank=0 col=80 row=2000 we=1
+TXN cq_deq dequeue t=1704000 idx=0
+TXN sched_in command t=1704000 aux=1 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=1709000 aux=1
+TXN ddr_cmd command t=1709000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=1729000 data=fdff
+TXN ddr_rd_beat beat t=1734000 data=a585
+TXN wb_rsp read_data t=1749000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=1749000 aux=1 data=a585fdff
+TXN sched_cmd command t=1754000 aux=0 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=1754000 aux=0 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=1759000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=1829000 aux=0 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=1829000 aux=0 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=1834000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=1904000 idx=1
+TXN sched_cmd command t=1904000 aux=0 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=1904000 idx=1
+TXN sched_in command t=1904000 aux=0 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=1909000 aux=0
+TXN ddr_cmd command t=1909000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=1924000 data=2 mask=0
+TXN ddr_wr_beat beat t=1929000 data=a5a5 mask=0
+TXN wb read t=2368000 addr=400 bte=0 cti=0
+TXN req request t=2369000 addr=400 aux=2 data=a5a50002 mask=f we=0
+TXN cq_enq enqueue t=2369000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=2384000 aux=2 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=2384000 aux=2 bank=0 col=200 row=0 type=4 we=0
+TXN wb write t=2388000 addr=8000100 bte=0 cti=0 data=a5a50003 sel=f
+TXN req request t=2389000 addr=8000100 aux=1 data=a5a50003 mask=f we=1
+TXN dp_wr write t=2389000 aux=1 data=a5a50003 mask=f
+TXN cq_enq enqueue t=2389000 bank=0 col=80 row=2000 we=1
+TXN ddr_cmd command t=2389000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=2459000 aux=2 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=2459000 aux=2 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=2464000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=2534000 idx=0
+TXN sched_cmd command t=2534000 aux=2 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=2534000 idx=0
+TXN sched_in command t=2534000 aux=2 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=2539000 aux=2
+TXN ddr_cmd command t=2539000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=2559000 data=fdff
+TXN ddr_rd_beat beat t=2564000 data=a585
+TXN wb_rsp read_data t=2579000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=2579000 aux=2 data=a585fdff
+TXN sched_cmd command t=2619000 aux=1 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=2619000 aux=1 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=2624000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=2694000 aux=1 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=2694000 aux=1 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=2699000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=2769000 idx=1
+TXN sched_cmd command t=2769000 aux=1 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=2769000 idx=1
+TXN sched_in command t=2769000 aux=1 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=2774000 aux=1
+TXN ddr_cmd command t=2774000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=2789000 data=3 mask=0
+TXN ddr_wr_beat beat t=2794000 data=a5a5 mask=0
+TXN wb read t=3198000 addr=400 bte=0 cti=0
+TXN req request t=3199000 addr=400 aux=3 data=a5a50003 mask=f we=0
+TXN cq_enq enqueue t=3199000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=3214000 aux=3 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=3214000 aux=3 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=3219000 addr=0 bank=0 cmd=2
+TXN wb write t=3223000 addr=8000100 bte=0 cti=0 data=a5a50004 sel=f
+TXN req request t=3224000 addr=8000100 aux=2 data=a5a50004 mask=f we=1
+TXN dp_wr write t=3224000 aux=2 data=a5a50004 mask=f
+TXN cq_enq enqueue t=3224000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=3289000 aux=3 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=3289000 aux=3 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=3294000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=3364000 idx=0
+TXN sched_cmd command t=3364000 aux=3 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=3364000 idx=0
+TXN sched_in command t=3364000 aux=3 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=3369000 aux=3
+TXN ddr_cmd command t=3369000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=3389000 data=fdff
+TXN ddr_rd_beat beat t=3394000 data=a585
+TXN wb_rsp read_data t=3409000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=3409000 aux=3 data=a585fdff
+TXN sched_cmd command t=3449000 aux=2 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=3449000 aux=2 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=3454000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=3524000 aux=2 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=3524000 aux=2 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=3529000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=3599000 idx=1
+TXN sched_cmd command t=3599000 aux=2 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=3599000 idx=1
+TXN sched_in command t=3599000 aux=2 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=3604000 aux=2
+TXN ddr_cmd command t=3604000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=3619000 data=4 mask=0
+TXN ddr_wr_beat beat t=3624000 data=a5a5 mask=0
+TXN wb read t=4028000 addr=400 bte=0 cti=0
+TXN req request t=4029000 addr=400 aux=4 data=a5a50004 mask=f we=0
+TXN cq_enq enqueue t=4029000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=4044000 aux=4 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=4044000 aux=4 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=4049000 addr=0 bank=0 cmd=2
+TXN wb write t=4058000 addr=8000100 bte=0 cti=0 data=a5a50005 sel=f
+TXN req request t=4059000 addr=8000100 aux=3 data=a5a50005 mask=f we=1
+TXN dp_wr write t=4059000 aux=3 data=a5a50005 mask=f
+TXN cq_enq enqueue t=4059000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=4119000 aux=4 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=4119000 aux=4 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=4124000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=4194000 idx=0
+TXN sched_cmd command t=4194000 aux=4 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=4194000 idx=0
+TXN sched_in command t=4194000 aux=4 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=4199000 aux=4
+TXN ddr_cmd command t=4199000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=4219000 data=fdff
+TXN ddr_rd_beat beat t=4224000 data=a585
+TXN wb_rsp read_data t=4239000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=4239000 aux=4 data=a585fdff
+TXN sched_cmd command t=4279000 aux=3 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=4279000 aux=3 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=4284000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=4354000 aux=3 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=4354000 aux=3 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=4359000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=4429000 idx=1
+TXN sched_cmd command t=4429000 aux=3 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=4429000 idx=1
+TXN sched_in command t=4429000 aux=3 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=4434000 aux=3
+TXN ddr_cmd command t=4434000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=4449000 data=5 mask=0
+TXN ddr_wr_beat beat t=4454000 data=a5a5 mask=0
+TXN wb read t=4858000 addr=400 bte=0 cti=0
+TXN req request t=4859000 addr=400 aux=5 data=a5a50005 mask=f we=0
+TXN cq_enq enqueue t=4859000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=4874000 aux=5 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=4874000 aux=5 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=4879000 addr=0 bank=0 cmd=2
+TXN wb write t=4893000 addr=8000100 bte=0 cti=0 data=a5a50006 sel=f
+TXN req request t=4894000 addr=8000100 aux=4 data=a5a50006 mask=f we=1
+TXN dp_wr write t=4894000 aux=4 data=a5a50006 mask=f
+TXN cq_enq enqueue t=4894000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=4949000 aux=5 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=4949000 aux=5 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=4954000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=5024000 idx=0
+TXN sched_cmd command t=5024000 aux=5 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=5024000 idx=0
+TXN sched_in command t=5024000 aux=5 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=5029000 aux=5
+TXN ddr_cmd command t=5029000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=5049000 data=fdff
+TXN ddr_rd_beat beat t=5054000 data=a585
+TXN wb_rsp read_data t=5069000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=5069000 aux=5 data=a585fdff
+TXN sched_cmd command t=5109000 aux=4 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=5109000 aux=4 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=5114000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=5184000 aux=4 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=5184000 aux=4 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=5189000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=5259000 idx=1
+TXN sched_cmd command t=5259000 aux=4 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=5259000 idx=1
+TXN sched_in command t=5259000 aux=4 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=5264000 aux=4
+TXN ddr_cmd command t=5264000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=5279000 data=6 mask=0
+TXN ddr_wr_beat beat t=5284000 data=a5a5 mask=0
+TXN wb read t=5688000 addr=400 bte=0 cti=0
+TXN req request t=5689000 addr=400 aux=6 data=a5a50006 mask=f we=0
+TXN cq_enq enqueue t=5689000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=5704000 aux=6 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=5704000 aux=6 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=5709000 addr=0 bank=0 cmd=2
+TXN wb write t=5728000 addr=8000100 bte=0 cti=0 data=a5a50007 sel=f
+TXN req request t=5729000 addr=8000100 aux=5 data=a5a50007 mask=f we=1
+TXN dp_wr write t=5729000 aux=5 data=a5a50007 mask=f
+TXN cq_enq enqueue t=5729000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=5779000 aux=6 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=5779000 aux=6 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=5784000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=5854000 idx=0
+TXN sched_cmd command t=5854000 aux=6 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=5854000 idx=0
+TXN sched_in command t=5854000 aux=6 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=5859000 aux=6
+TXN ddr_cmd command t=5859000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=5879000 data=fdff
+TXN ddr_rd_beat beat t=5884000 data=a585
+TXN wb_rsp read_data t=5899000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=5899000 aux=6 data=a585fdff
+TXN sched_cmd command t=5939000 aux=5 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=5939000 aux=5 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=5944000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=6014000 aux=5 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=6014000 aux=5 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=6019000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=6089000 idx=1
+TXN sched_cmd command t=6089000 aux=5 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=6089000 idx=1
+TXN sched_in command t=6089000 aux=5 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=6094000 aux=5
+TXN ddr_cmd command t=6094000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=6109000 data=7 mask=0
+TXN ddr_wr_beat beat t=6114000 data=a5a5 mask=0
+TXN wb read t=6518000 addr=400 bte=0 cti=0
+TXN req request t=6519000 addr=400 aux=7 data=a5a50007 mask=f we=0
+TXN cq_enq enqueue t=6519000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=6534000 aux=7 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=6534000 aux=7 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=6539000 addr=0 bank=0 cmd=2
+TXN wb write t=6563000 addr=8000100 bte=0 cti=0 data=a5a50008 sel=f
+TXN req request t=6564000 addr=8000100 aux=6 data=a5a50008 mask=f we=1
+TXN dp_wr write t=6564000 aux=6 data=a5a50008 mask=f
+TXN cq_enq enqueue t=6564000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=6609000 aux=7 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=6609000 aux=7 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=6614000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=6684000 idx=0
+TXN sched_cmd command t=6684000 aux=7 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=6684000 idx=0
+TXN sched_in command t=6684000 aux=7 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=6689000 aux=7
+TXN ddr_cmd command t=6689000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=6709000 data=fdff
+TXN ddr_rd_beat beat t=6714000 data=a585
+TXN wb_rsp read_data t=6729000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=6729000 aux=7 data=a585fdff
+TXN sched_cmd command t=6769000 aux=6 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=6769000 aux=6 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=6774000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=6844000 aux=6 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=6844000 aux=6 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=6849000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=6919000 idx=1
+TXN sched_cmd command t=6919000 aux=6 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=6919000 idx=1
+TXN sched_in command t=6919000 aux=6 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=6924000 aux=6
+TXN ddr_cmd command t=6924000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=6939000 data=8 mask=0
+TXN ddr_wr_beat beat t=6944000 data=a5a5 mask=0
+TXN wb read t=7348000 addr=400 bte=0 cti=0
+TXN req request t=7349000 addr=400 aux=8 data=a5a50008 mask=f we=0
+TXN cq_enq enqueue t=7349000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=7364000 aux=8 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=7364000 aux=8 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=7369000 addr=0 bank=0 cmd=2
+TXN wb write t=7398000 addr=8000100 bte=0 cti=0 data=a5a50009 sel=f
+TXN req request t=7399000 addr=8000100 aux=7 data=a5a50009 mask=f we=1
+TXN dp_wr write t=7399000 aux=7 data=a5a50009 mask=f
+TXN cq_enq enqueue t=7399000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=7439000 aux=8 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=7439000 aux=8 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=7444000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=7514000 idx=0
+TXN sched_cmd command t=7514000 aux=8 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=7514000 idx=0
+TXN sched_in command t=7514000 aux=8 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=7519000 aux=8
+TXN ddr_cmd command t=7519000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=7539000 data=fdff
+TXN ddr_rd_beat beat t=7544000 data=a585
+TXN wb_rsp read_data t=7559000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=7559000 aux=8 data=a585fdff
+TXN sched_cmd command t=7599000 aux=7 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=7599000 aux=7 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=7604000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=7674000 aux=7 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=7674000 aux=7 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=7679000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=7749000 idx=1
+TXN sched_cmd command t=7749000 aux=7 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=7749000 idx=1
+TXN sched_in command t=7749000 aux=7 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=7754000 aux=7
+TXN ddr_cmd command t=7754000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=7769000 data=9 mask=0
+TXN ddr_wr_beat beat t=7774000 data=a5a5 mask=0
+TXN wb read t=8178000 addr=400 bte=0 cti=0
+TXN req request t=8179000 addr=400 aux=9 data=a5a50009 mask=f we=0
+TXN cq_enq enqueue t=8179000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=8194000 aux=9 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=8194000 aux=9 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=8199000 addr=0 bank=0 cmd=2
+TXN wb write t=8233000 addr=8000100 bte=0 cti=0 data=a5a5000a sel=f
+TXN req request t=8234000 addr=8000100 aux=8 data=a5a5000a mask=f we=1
+TXN dp_wr write t=8234000 aux=8 data=a5a5000a mask=f
+TXN cq_enq enqueue t=8234000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=8269000 aux=9 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=8269000 aux=9 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=8274000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=8344000 idx=0
+TXN sched_cmd command t=8344000 aux=9 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=8344000 idx=0
+TXN sched_in command t=8344000 aux=9 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=8349000 aux=9
+TXN ddr_cmd command t=8349000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=8369000 data=fdff
+TXN ddr_rd_beat beat t=8374000 data=a585
+TXN wb_rsp read_data t=8389000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=8389000 aux=9 data=a585fdff
+TXN sched_cmd command t=8429000 aux=8 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=8429000 aux=8 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=8434000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=8504000 aux=8 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=8504000 aux=8 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=8509000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=8579000 idx=1
+TXN sched_cmd command t=8579000 aux=8 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=8579000 idx=1
+TXN sched_in command t=8579000 aux=8 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=8584000 aux=8
+TXN ddr_cmd command t=8584000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=8599000 data=a mask=0
+TXN ddr_wr_beat beat t=8604000 data=a5a5 mask=0
+TXN wb read t=9008000 addr=400 bte=0 cti=0
+TXN req request t=9009000 addr=400 aux=a data=a5a5000a mask=f we=0
+TXN cq_enq enqueue t=9009000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=9024000 aux=a bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=9024000 aux=a bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=9029000 addr=0 bank=0 cmd=2
+TXN wb write t=9068000 addr=8000100 bte=0 cti=0 data=a5a5000b sel=f
+TXN req request t=9069000 addr=8000100 aux=9 data=a5a5000b mask=f we=1
+TXN dp_wr write t=9069000 aux=9 data=a5a5000b mask=f
+TXN cq_enq enqueue t=9069000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=9099000 aux=a bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=9099000 aux=a bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=9104000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=9174000 idx=0
+TXN sched_cmd command t=9174000 aux=a bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=9174000 idx=0
+TXN sched_in command t=9174000 aux=a bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=9179000 aux=a
+TXN ddr_cmd command t=9179000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=9199000 data=fdff
+TXN ddr_rd_beat beat t=9204000 data=a585
+TXN wb_rsp read_data t=9219000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=9219000 aux=a data=a585fdff
+TXN sched_cmd command t=9259000 aux=9 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=9259000 aux=9 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=9264000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=9334000 aux=9 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=9334000 aux=9 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=9339000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=9409000 idx=1
+TXN sched_cmd command t=9409000 aux=9 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=9409000 idx=1
+TXN sched_in command t=9409000 aux=9 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=9414000 aux=9
+TXN ddr_cmd command t=9414000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=9429000 data=b mask=0
+TXN ddr_wr_beat beat t=9434000 data=a5a5 mask=0
+TXN wb read t=9838000 addr=400 bte=0 cti=0
+TXN req request t=9839000 addr=400 aux=b data=a5a5000b mask=f we=0
+TXN cq_enq enqueue t=9839000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=9854000 aux=b bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=9854000 aux=b bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=9859000 addr=0 bank=0 cmd=2
+TXN wb write t=9903000 addr=8000100 bte=0 cti=0 data=a5a5000c sel=f
+TXN req request t=9904000 addr=8000100 aux=a data=a5a5000c mask=f we=1
+TXN dp_wr write t=9904000 aux=a data=a5a5000c mask=f
+TXN cq_enq enqueue t=9904000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=9929000 aux=b bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=9929000 aux=b bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=9934000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=10004000 idx=0
+TXN sched_cmd command t=10004000 aux=b bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=10004000 idx=0
+TXN sched_in command t=10004000 aux=b bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=10009000 aux=b
+TXN ddr_cmd command t=10009000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=10029000 data=fdff
+TXN ddr_rd_beat beat t=10034000 data=a585
+TXN wb_rsp read_data t=10049000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=10049000 aux=b data=a585fdff
+TXN sched_cmd command t=10089000 aux=a bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=10089000 aux=a bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=10094000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=10164000 aux=a bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=10164000 aux=a bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=10169000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=10239000 idx=1
+TXN sched_cmd command t=10239000 aux=a bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=10239000 idx=1
+TXN sched_in command t=10239000 aux=a bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=10244000 aux=a
+TXN ddr_cmd command t=10244000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=10259000 data=c mask=0
+TXN ddr_wr_beat beat t=10264000 data=a5a5 mask=0
+TXN wb read t=10668000 addr=400 bte=0 cti=0
+TXN req request t=10669000 addr=400 aux=c data=a5a5000c mask=f we=0
+TXN cq_enq enqueue t=10669000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=10684000 aux=c bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=10684000 aux=c bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=10689000 addr=0 bank=0 cmd=2
+TXN wb write t=10738000 addr=8000100 bte=0 cti=0 data=a5a5000d sel=f
+TXN req request t=10739000 addr=8000100 aux=b data=a5a5000d mask=f we=1
+TXN dp_wr write t=10739000 aux=b data=a5a5000d mask=f
+TXN cq_enq enqueue t=10739000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=10759000 aux=c bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=10759000 aux=c bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=10764000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=10834000 idx=0
+TXN sched_cmd command t=10834000 aux=c bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=10834000 idx=0
+TXN sched_in command t=10834000 aux=c bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=10839000 aux=c
+TXN ddr_cmd command t=10839000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=10859000 data=fdff
+TXN ddr_rd_beat beat t=10864000 data=a585
+TXN wb_rsp read_data t=10879000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=10879000 aux=c data=a585fdff
+TXN sched_cmd command t=10919000 aux=b bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=10919000 aux=b bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=10924000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=10994000 aux=b bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=10994000 aux=b bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=10999000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=11069000 idx=1
+TXN sched_cmd command t=11069000 aux=b bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=11069000 idx=1
+TXN sched_in command t=11069000 aux=b bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=11074000 aux=b
+TXN ddr_cmd command t=11074000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=11089000 data=d mask=0
+TXN ddr_wr_beat beat t=11094000 data=a5a5 mask=0
+TXN wb read t=11498000 addr=400 bte=0 cti=0
+TXN req request t=11499000 addr=400 aux=d data=a5a5000d mask=f we=0
+TXN cq_enq enqueue t=11499000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=11514000 aux=d bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=11514000 aux=d bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=11519000 addr=0 bank=0 cmd=2
+TXN wb write t=11573000 addr=8000100 bte=0 cti=0 data=a5a5000e sel=f
+TXN req request t=11574000 addr=8000100 aux=c data=a5a5000e mask=f we=1
+TXN dp_wr write t=11574000 aux=c data=a5a5000e mask=f
+TXN cq_enq enqueue t=11574000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=11589000 aux=d bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=11589000 aux=d bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=11594000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=11664000 idx=0
+TXN sched_cmd command t=11664000 aux=d bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=11664000 idx=0
+TXN sched_in command t=11664000 aux=d bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=11669000 aux=d
+TXN ddr_cmd command t=11669000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=11689000 data=fdff
+TXN ddr_rd_beat beat t=11694000 data=a585
+TXN wb_rsp read_data t=11709000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=11709000 aux=d data=a585fdff
+TXN sched_cmd command t=11749000 aux=c bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=11749000 aux=c bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=11754000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=11824000 aux=c bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=11824000 aux=c bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=11829000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=11899000 idx=1
+TXN sched_cmd command t=11899000 aux=c bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=11899000 idx=1
+TXN sched_in command t=11899000 aux=c bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=11904000 aux=c
+TXN ddr_cmd command t=11904000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=11919000 data=e mask=0
+TXN ddr_wr_beat beat t=11924000 data=a5a5 mask=0
+TXN wb read t=12328000 addr=400 bte=0 cti=0
+TXN req request t=12329000 addr=400 aux=e data=a5a5000e mask=f we=0
+TXN cq_enq enqueue t=12329000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=12344000 aux=e bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=12344000 aux=e bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=12349000 addr=0 bank=0 cmd=2
+TXN wb write t=12408000 addr=8000100 bte=0 cti=0 data=a5a5000f sel=f
+TXN req request t=12409000 addr=8000100 aux=d data=a5a5000f mask=f we=1
+TXN dp_wr write t=12409000 aux=d data=a5a5000f mask=f
+TXN cq_enq enqueue t=12409000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=12419000 aux=e bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=12419000 aux=e bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=12424000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=12494000 idx=0
+TXN sched_cmd command t=12494000 aux=e bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=12494000 idx=0
+TXN sched_in command t=12494000 aux=e bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=12499000 aux=e
+TXN ddr_cmd command t=12499000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=12519000 data=fdff
+TXN ddr_rd_beat beat t=12524000 data=a585
+TXN wb_rsp read_data t=12539000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=12539000 aux=e data=a585fdff
+TXN sched_cmd command t=12579000 aux=d bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=12579000 aux=d bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=12584000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=12654000 aux=d bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=12654000 aux=d bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=12659000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=12729000 idx=1
+TXN sched_cmd command t=12729000 aux=d bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=12729000 idx=1
+TXN sched_in command t=12729000 aux=d bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=12734000 aux=d
+TXN ddr_cmd command t=12734000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=12749000 data=f mask=0
+TXN ddr_wr_beat beat t=12754000 data=a5a5 mask=0
+TXN wb read t=13158000 addr=400 bte=0 cti=0
+TXN req request t=13159000 addr=400 aux=f data=a5a5000f mask=f we=0
+TXN cq_enq enqueue t=13159000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=13174000 aux=f bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=13174000 aux=f bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=13179000 addr=0 bank=0 cmd=2
+TXN wb write t=13243000 addr=8000100 bte=0 cti=0 data=a5a50010 sel=f
+TXN req request t=13244000 addr=8000100 aux=e data=a5a50010 mask=f we=1
+TXN dp_wr write t=13244000 aux=e data=a5a50010 mask=f
+TXN cq_enq enqueue t=13244000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=13249000 aux=f bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=13249000 aux=f bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=13254000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=13324000 idx=0
+TXN sched_cmd command t=13324000 aux=f bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=13324000 idx=0
+TXN sched_in command t=13324000 aux=f bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=13329000 aux=f
+TXN ddr_cmd command t=13329000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=13349000 data=fdff
+TXN ddr_rd_beat beat t=13354000 data=a585
+TXN wb_rsp read_data t=13369000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=13369000 aux=f data=a585fdff
+TXN sched_cmd command t=13409000 aux=e bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=13409000 aux=e bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=13414000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=13484000 aux=e bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=13484000 aux=e bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=13489000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=13559000 idx=1
+TXN sched_cmd command t=13559000 aux=e bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=13559000 idx=1
+TXN sched_in command t=13559000 aux=e bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=13564000 aux=e
+TXN ddr_cmd command t=13564000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=13579000 data=10 mask=0
+TXN ddr_wr_beat beat t=13584000 data=a5a5 mask=0
+TXN wb read t=13988000 addr=400 bte=0 cti=0
+TXN req request t=13989000 addr=400 aux=0 data=a5a50010 mask=f we=0
+TXN cq_enq enqueue t=13989000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=14004000 aux=0 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=14004000 aux=0 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=14009000 addr=0 bank=0 cmd=2
+TXN wb write t=14078000 addr=8000100 bte=0 cti=0 data=a5a50011 sel=f
+TXN req request t=14079000 addr=8000100 aux=f data=a5a50011 mask=f we=1
+TXN sched_cmd command t=14079000 aux=0 bank=0 col=200 row=0 type=1 we=0
+TXN dp_wr write t=14079000 aux=f data=a5a50011 mask=f
+TXN cq_enq enqueue t=14079000 bank=0 col=80 row=2000 we=1
+TXN sched_in command t=14079000 aux=0 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=14084000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=14154000 idx=0
+TXN sched_cmd command t=14154000 aux=0 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=14154000 idx=0
+TXN sched_in command t=14154000 aux=0 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=14159000 aux=0
+TXN ddr_cmd command t=14159000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=14179000 data=fdff
+TXN ddr_rd_beat beat t=14184000 data=a585
+TXN wb_rsp read_data t=14199000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=14199000 aux=0 data=a585fdff
+TXN sched_cmd command t=14239000 aux=f bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=14239000 aux=f bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=14244000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=14314000 aux=f bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=14314000 aux=f bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=14319000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=14389000 idx=1
+TXN sched_cmd command t=14389000 aux=f bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=14389000 idx=1
+TXN sched_in command t=14389000 aux=f bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=14394000 aux=f
+TXN ddr_cmd command t=14394000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=14409000 data=11 mask=0
+TXN ddr_wr_beat beat t=14414000 data=a5a5 mask=0
+TXN wb read t=14818000 addr=400 bte=0 cti=0
+TXN req request t=14819000 addr=400 aux=1 data=a5a50011 mask=f we=0
+TXN cq_enq enqueue t=14819000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=14834000 aux=1 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=14834000 aux=1 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=14839000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=14909000 aux=1 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=14909000 aux=1 bank=0 col=200 row=0 type=1 we=0
+TXN wb write t=14913000 addr=8000100 bte=0 cti=0 data=a5a50012 sel=f
+TXN req request t=14914000 addr=8000100 aux=0 data=a5a50012 mask=f we=1
+TXN dp_wr write t=14914000 aux=0 data=a5a50012 mask=f
+TXN cq_enq enqueue t=14914000 bank=0 col=80 row=2000 we=1
+TXN ddr_cmd command t=14914000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=14984000 idx=0
+TXN sched_cmd command t=14984000 aux=1 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=14984000 idx=0
+TXN sched_in command t=14984000 aux=1 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=14989000 aux=1
+TXN ddr_cmd command t=14989000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=15009000 data=fdff
+TXN ddr_rd_beat beat t=15014000 data=a585
+TXN wb_rsp read_data t=15029000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=15029000 aux=1 data=a585fdff
+TXN sched_cmd command t=15069000 aux=0 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=15069000 aux=0 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=15074000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=15144000 aux=0 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=15144000 aux=0 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=15149000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=15219000 idx=1
+TXN sched_cmd command t=15219000 aux=0 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=15219000 idx=1
+TXN sched_in command t=15219000 aux=0 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=15224000 aux=0
+TXN ddr_cmd command t=15224000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=15239000 data=12 mask=0
+TXN ddr_wr_beat beat t=15244000 data=a5a5 mask=0
+TXN wb read t=15648000 addr=400 bte=0 cti=0
+TXN req request t=15649000 addr=400 aux=2 data=a5a50012 mask=f we=0
+TXN cq_enq enqueue t=15649000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=15664000 aux=2 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=15664000 aux=2 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=15669000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=15739000 aux=2 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=15739000 aux=2 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=15744000 addr=0 bank=0 cmd=3
+TXN wb write t=15748000 addr=8000100 bte=0 cti=0 data=a5a50013 sel=f
+TXN req request t=15749000 addr=8000100 aux=1 data=a5a50013 mask=f we=1
+TXN dp_wr write t=15749000 aux=1 data=a5a50013 mask=f
+TXN cq_enq enqueue t=15749000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=15814000 idx=0
+TXN sched_cmd command t=15814000 aux=2 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=15814000 idx=0
+TXN sched_in command t=15814000 aux=2 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=15819000 aux=2
+TXN ddr_cmd command t=15819000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=15839000 data=fdff
+TXN ddr_rd_beat beat t=15844000 data=a585
+TXN wb_rsp read_data t=15859000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=15859000 aux=2 data=a585fdff
+TXN sched_cmd command t=15899000 aux=1 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=15899000 aux=1 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=15904000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=15974000 aux=1 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=15974000 aux=1 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=15979000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=16049000 idx=1
+TXN sched_cmd command t=16049000 aux=1 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=16049000 idx=1
+TXN sched_in command t=16049000 aux=1 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=16054000 aux=1
+TXN ddr_cmd command t=16054000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=16069000 data=13 mask=0
+TXN ddr_wr_beat beat t=16074000 data=a5a5 mask=0
+TXN wb read t=16478000 addr=400 bte=0 cti=0
+TXN req request t=16479000 addr=400 aux=3 data=a5a50013 mask=f we=0
+TXN cq_enq enqueue t=16479000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=16494000 aux=3 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=16494000 aux=3 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=16499000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=16569000 aux=3 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=16569000 aux=3 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=16574000 addr=0 bank=0 cmd=3
+TXN wb write t=16583000 addr=8000100 bte=0 cti=0 data=a5a50014 sel=f
+TXN req request t=16584000 addr=8000100 aux=2 data=a5a50014 mask=f we=1
+TXN dp_wr write t=16584000 aux=2 data=a5a50014 mask=f
+TXN cq_enq enqueue t=16584000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=16644000 idx=0
+TXN sched_cmd command t=16644000 aux=3 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=16644000 idx=0
+TXN sched_in command t=16644000 aux=3 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=16649000 aux=3
+TXN ddr_cmd command t=16649000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=16669000 data=fdff
+TXN ddr_rd_beat beat t=16674000 data=a585
+TXN wb_rsp read_data t=16689000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=16689000 aux=3 data=a585fdff
+TXN sched_cmd command t=16729000 aux=2 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=16729000 aux=2 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=16734000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=16804000 aux=2 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=16804000 aux=2 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=16809000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=16879000 idx=1
+TXN sched_cmd command t=16879000 aux=2 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=16879000 idx=1
+TXN sched_in command t=16879000 aux=2 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=16884000 aux=2
+TXN ddr_cmd command t=16884000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=16899000 data=14 mask=0
+TXN ddr_wr_beat beat t=16904000 data=a5a5 mask=0
+TXN wb read t=17308000 addr=400 bte=0 cti=0
+TXN req request t=17309000 addr=400 aux=4 data=a5a50014 mask=f we=0
+TXN cq_enq enqueue t=17309000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=17324000 aux=4 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=17324000 aux=4 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=17329000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=17399000 aux=4 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=17399000 aux=4 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=17404000 addr=0 bank=0 cmd=3
+TXN wb write t=17418000 addr=8000100 bte=0 cti=0 data=a5a50015 sel=f
+TXN req request t=17419000 addr=8000100 aux=3 data=a5a50015 mask=f we=1
+TXN dp_wr write t=17419000 aux=3 data=a5a50015 mask=f
+TXN cq_enq enqueue t=17419000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=17474000 idx=0
+TXN sched_cmd command t=17474000 aux=4 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=17474000 idx=0
+TXN sched_in command t=17474000 aux=4 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=17479000 aux=4
+TXN ddr_cmd command t=17479000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=17499000 data=fdff
+TXN ddr_rd_beat beat t=17504000 data=a585
+TXN wb_rsp read_data t=17519000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=17519000 aux=4 data=a585fdff
+TXN sched_cmd command t=17559000 aux=3 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=17559000 aux=3 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=17564000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=17634000 aux=3 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=17634000 aux=3 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=17639000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=17709000 idx=1
+TXN sched_cmd command t=17709000 aux=3 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=17709000 idx=1
+TXN sched_in command t=17709000 aux=3 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=17714000 aux=3
+TXN ddr_cmd command t=17714000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=17729000 data=15 mask=0
+TXN ddr_wr_beat beat t=17734000 data=a5a5 mask=0
+TXN wb read t=18138000 addr=400 bte=0 cti=0
+TXN req request t=18139000 addr=400 aux=5 data=a5a50015 mask=f we=0
+TXN cq_enq enqueue t=18139000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=18154000 aux=5 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=18154000 aux=5 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=18159000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=18229000 aux=5 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=18229000 aux=5 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=18234000 addr=0 bank=0 cmd=3
+TXN wb write t=18253000 addr=8000100 bte=0 cti=0 data=a5a50016 sel=f
+TXN req request t=18254000 addr=8000100 aux=4 data=a5a50016 mask=f we=1
+TXN dp_wr write t=18254000 aux=4 data=a5a50016 mask=f
+TXN cq_enq enqueue t=18254000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=18304000 idx=0
+TXN sched_cmd command t=18304000 aux=5 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=18304000 idx=0
+TXN sched_in command t=18304000 aux=5 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=18309000 aux=5
+TXN ddr_cmd command t=18309000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=18329000 data=fdff
+TXN ddr_rd_beat beat t=18334000 data=a585
+TXN wb_rsp read_data t=18349000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=18349000 aux=5 data=a585fdff
+TXN sched_cmd command t=18389000 aux=4 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=18389000 aux=4 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=18394000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=18464000 aux=4 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=18464000 aux=4 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=18469000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=18539000 idx=1
+TXN sched_cmd command t=18539000 aux=4 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=18539000 idx=1
+TXN sched_in command t=18539000 aux=4 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=18544000 aux=4
+TXN ddr_cmd command t=18544000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=18559000 data=16 mask=0
+TXN ddr_wr_beat beat t=18564000 data=a5a5 mask=0
+TXN wb read t=18968000 addr=400 bte=0 cti=0
+TXN req request t=18969000 addr=400 aux=6 data=a5a50016 mask=f we=0
+TXN cq_enq enqueue t=18969000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=18984000 aux=6 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=18984000 aux=6 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=18989000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=19059000 aux=6 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=19059000 aux=6 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=19064000 addr=0 bank=0 cmd=3
+TXN wb write t=19088000 addr=8000100 bte=0 cti=0 data=a5a50017 sel=f
+TXN req request t=19089000 addr=8000100 aux=5 data=a5a50017 mask=f we=1
+TXN dp_wr write t=19089000 aux=5 data=a5a50017 mask=f
+TXN cq_enq enqueue t=19089000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=19134000 idx=0
+TXN sched_cmd command t=19134000 aux=6 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=19134000 idx=0
+TXN sched_in command t=19134000 aux=6 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=19139000 aux=6
+TXN ddr_cmd command t=19139000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=19159000 data=fdff
+TXN ddr_rd_beat beat t=19164000 data=a585
+TXN wb_rsp read_data t=19179000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=19179000 aux=6 data=a585fdff
+TXN sched_cmd command t=19219000 aux=5 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=19219000 aux=5 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=19224000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=19294000 aux=5 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=19294000 aux=5 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=19299000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=19369000 idx=1
+TXN sched_cmd command t=19369000 aux=5 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=19369000 idx=1
+TXN sched_in command t=19369000 aux=5 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=19374000 aux=5
+TXN ddr_cmd command t=19374000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=19389000 data=17 mask=0
+TXN ddr_wr_beat beat t=19394000 data=a5a5 mask=0
+TXN wb read t=19798000 addr=400 bte=0 cti=0
+TXN req request t=19799000 addr=400 aux=7 data=a5a50017 mask=f we=0
+TXN cq_enq enqueue t=19799000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=19814000 aux=7 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=19814000 aux=7 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=19819000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=19889000 aux=7 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=19889000 aux=7 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=19894000 addr=0 bank=0 cmd=3
+TXN wb write t=19923000 addr=8000100 bte=0 cti=0 data=a5a50018 sel=f
+TXN req request t=19924000 addr=8000100 aux=6 data=a5a50018 mask=f we=1
+TXN dp_wr write t=19924000 aux=6 data=a5a50018 mask=f
+TXN cq_enq enqueue t=19924000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=19964000 idx=0
+TXN sched_cmd command t=19964000 aux=7 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=19964000 idx=0
+TXN sched_in command t=19964000 aux=7 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=19969000 aux=7
+TXN ddr_cmd command t=19969000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=19989000 data=fdff
+TXN ddr_rd_beat beat t=19994000 data=a585
+TXN wb_rsp read_data t=20009000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=20009000 aux=7 data=a585fdff
+TXN sched_cmd command t=20049000 aux=6 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=20049000 aux=6 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=20054000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=20124000 aux=6 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=20124000 aux=6 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=20129000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=20199000 idx=1
+TXN sched_cmd command t=20199000 aux=6 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=20199000 idx=1
+TXN sched_in command t=20199000 aux=6 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=20204000 aux=6
+TXN ddr_cmd command t=20204000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=20219000 data=18 mask=0
+TXN ddr_wr_beat beat t=20224000 data=a5a5 mask=0
+TXN wb read t=20628000 addr=400 bte=0 cti=0
+TXN req request t=20629000 addr=400 aux=8 data=a5a50018 mask=f we=0
+TXN cq_enq enqueue t=20629000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=20644000 aux=8 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=20644000 aux=8 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=20649000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=20719000 aux=8 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=20719000 aux=8 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=20724000 addr=0 bank=0 cmd=3
+TXN wb write t=20758000 addr=8000100 bte=0 cti=0 data=a5a50019 sel=f
+TXN req request t=20759000 addr=8000100 aux=7 data=a5a50019 mask=f we=1
+TXN dp_wr write t=20759000 aux=7 data=a5a50019 mask=f
+TXN cq_enq enqueue t=20759000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=20794000 idx=0
+TXN sched_cmd command t=20794000 aux=8 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=20794000 idx=0
+TXN sched_in command t=20794000 aux=8 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=20799000 aux=8
+TXN ddr_cmd command t=20799000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=20819000 data=fdff
+TXN ddr_rd_beat beat t=20824000 data=a585
+TXN wb_rsp read_data t=20839000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=20839000 aux=8 data=a585fdff
+TXN sched_cmd command t=20879000 aux=7 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=20879000 aux=7 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=20884000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=20954000 aux=7 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=20954000 aux=7 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=20959000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=21029000 idx=1
+TXN sched_cmd command t=21029000 aux=7 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=21029000 idx=1
+TXN sched_in command t=21029000 aux=7 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=21034000 aux=7
+TXN ddr_cmd command t=21034000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=21049000 data=19 mask=0
+TXN ddr_wr_beat beat t=21054000 data=a5a5 mask=0
+TXN wb read t=21458000 addr=400 bte=0 cti=0
+TXN req request t=21459000 addr=400 aux=9 data=a5a50019 mask=f we=0
+TXN cq_enq enqueue t=21459000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=21474000 aux=9 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=21474000 aux=9 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=21479000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=21549000 aux=9 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=21549000 aux=9 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=21554000 addr=0 bank=0 cmd=3
+TXN wb write t=21593000 addr=8000100 bte=0 cti=0 data=a5a5001a sel=f
+TXN req request t=21594000 addr=8000100 aux=8 data=a5a5001a mask=f we=1
+TXN dp_wr write t=21594000 aux=8 data=a5a5001a mask=f
+TXN cq_enq enqueue t=21594000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=21624000 idx=0
+TXN sched_cmd command t=21624000 aux=9 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=21624000 idx=0
+TXN sched_in command t=21624000 aux=9 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=21629000 aux=9
+TXN ddr_cmd command t=21629000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=21649000 data=fdff
+TXN ddr_rd_beat beat t=21654000 data=a585
+TXN wb_rsp read_data t=21669000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=21669000 aux=9 data=a585fdff
+TXN sched_cmd command t=21709000 aux=8 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=21709000 aux=8 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=21714000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=21784000 aux=8 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=21784000 aux=8 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=21789000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=21859000 idx=1
+TXN sched_cmd command t=21859000 aux=8 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=21859000 idx=1
+TXN sched_in command t=21859000 aux=8 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=21864000 aux=8
+TXN ddr_cmd command t=21864000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=21879000 data=1a mask=0
+TXN ddr_wr_beat beat t=21884000 data=a5a5 mask=0
+TXN wb read t=22288000 addr=400 bte=0 cti=0
+TXN req request t=22289000 addr=400 aux=a data=a5a5001a mask=f we=0
+TXN cq_enq enqueue t=22289000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=22304000 aux=a bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=22304000 aux=a bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=22309000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=22379000 aux=a bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=22379000 aux=a bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=22384000 addr=0 bank=0 cmd=3
+TXN wb write t=22428000 addr=8000100 bte=0 cti=0 data=a5a5001b sel=f
+TXN req request t=22429000 addr=8000100 aux=9 data=a5a5001b mask=f we=1
+TXN dp_wr write t=22429000 aux=9 data=a5a5001b mask=f
+TXN cq_enq enqueue t=22429000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=22454000 idx=0
+TXN sched_cmd command t=22454000 aux=a bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=22454000 idx=0
+TXN sched_in command t=22454000 aux=a bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=22459000 aux=a
+TXN ddr_cmd command t=22459000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=22479000 data=fdff
+TXN ddr_rd_beat beat t=22484000 data=a585
+TXN wb_rsp read_data t=22499000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=22499000 aux=a data=a585fdff
+TXN sched_cmd command t=22539000 aux=9 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=22539000 aux=9 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=22544000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=22614000 aux=9 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=22614000 aux=9 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=22619000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=22689000 idx=1
+TXN sched_cmd command t=22689000 aux=9 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=22689000 idx=1
+TXN sched_in command t=22689000 aux=9 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=22694000 aux=9
+TXN ddr_cmd command t=22694000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=22709000 data=1b mask=0
+TXN ddr_wr_beat beat t=22714000 data=a5a5 mask=0
+TXN wb read t=23118000 addr=400 bte=0 cti=0
+TXN req request t=23119000 addr=400 aux=b data=a5a5001b mask=f we=0
+TXN cq_enq enqueue t=23119000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=23134000 aux=b bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=23134000 aux=b bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=23139000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=23209000 aux=b bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=23209000 aux=b bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=23214000 addr=0 bank=0 cmd=3
+TXN wb write t=23263000 addr=8000100 bte=0 cti=0 data=a5a5001c sel=f
+TXN req request t=23264000 addr=8000100 aux=a data=a5a5001c mask=f we=1
+TXN dp_wr write t=23264000 aux=a data=a5a5001c mask=f
+TXN cq_enq enqueue t=23264000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=23284000 idx=0
+TXN sched_cmd command t=23284000 aux=b bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=23284000 idx=0
+TXN sched_in command t=23284000 aux=b bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=23289000 aux=b
+TXN ddr_cmd command t=23289000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=23309000 data=fdff
+TXN ddr_rd_beat beat t=23314000 data=a585
+TXN wb_rsp read_data t=23329000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=23329000 aux=b data=a585fdff
+TXN sched_cmd command t=23369000 aux=a bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=23369000 aux=a bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=23374000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=23444000 aux=a bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=23444000 aux=a bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=23449000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=23519000 idx=1
+TXN sched_cmd command t=23519000 aux=a bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=23519000 idx=1
+TXN sched_in command t=23519000 aux=a bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=23524000 aux=a
+TXN ddr_cmd command t=23524000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=23539000 data=1c mask=0
+TXN ddr_wr_beat beat t=23544000 data=a5a5 mask=0
+TXN wb read t=23948000 addr=400 bte=0 cti=0
+TXN req request t=23949000 addr=400 aux=c data=a5a5001c mask=f we=0
+TXN cq_enq enqueue t=23949000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=23964000 aux=c bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=23964000 aux=c bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=23969000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=24039000 aux=c bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=24039000 aux=c bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=24044000 addr=0 bank=0 cmd=3
+TXN wb write t=24098000 addr=8000100 bte=0 cti=0 data=a5a5001d sel=f
+TXN req request t=24099000 addr=8000100 aux=b data=a5a5001d mask=f we=1
+TXN dp_wr write t=24099000 aux=b data=a5a5001d mask=f
+TXN cq_enq enqueue t=24099000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=24114000 idx=0
+TXN sched_cmd command t=24114000 aux=c bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=24114000 idx=0
+TXN sched_in command t=24114000 aux=c bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=24119000 aux=c
+TXN ddr_cmd command t=24119000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=24139000 data=fdff
+TXN ddr_rd_beat beat t=24144000 data=a585
+TXN wb_rsp read_data t=24159000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=24159000 aux=c data=a585fdff
+TXN sched_cmd command t=24199000 aux=b bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=24199000 aux=b bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=24204000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=24274000 aux=b bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=24274000 aux=b bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=24279000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=24349000 idx=1
+TXN sched_cmd command t=24349000 aux=b bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=24349000 idx=1
+TXN sched_in command t=24349000 aux=b bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=24354000 aux=b
+TXN ddr_cmd command t=24354000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=24369000 data=1d mask=0
+TXN ddr_wr_beat beat t=24374000 data=a5a5 mask=0
+TXN wb read t=24778000 addr=400 bte=0 cti=0
+TXN req request t=24779000 addr=400 aux=d data=a5a5001d mask=f we=0
+TXN cq_enq enqueue t=24779000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=24794000 aux=d bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=24794000 aux=d bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=24799000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=24869000 aux=d bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=24869000 aux=d bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=24874000 addr=0 bank=0 cmd=3
+TXN wb write t=24933000 addr=8000100 bte=0 cti=0 data=a5a5001e sel=f
+TXN req request t=24934000 addr=8000100 aux=c data=a5a5001e mask=f we=1
+TXN dp_wr write t=24934000 aux=c data=a5a5001e mask=f
+TXN cq_enq enqueue t=24934000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=24944000 idx=0
+TXN sched_cmd command t=24944000 aux=d bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=24944000 idx=0
+TXN sched_in command t=24944000 aux=d bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=24949000 aux=d
+TXN ddr_cmd command t=24949000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=24969000 data=fdff
+TXN ddr_rd_beat beat t=24974000 data=a585
+TXN wb_rsp read_data t=24989000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=24989000 aux=d data=a585fdff
+TXN sched_cmd command t=25029000 aux=c bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=25029000 aux=c bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=25034000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=25104000 aux=c bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=25104000 aux=c bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=25109000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=25179000 idx=1
+TXN sched_cmd command t=25179000 aux=c bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=25179000 idx=1
+TXN sched_in command t=25179000 aux=c bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=25184000 aux=c
+TXN ddr_cmd command t=25184000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=25199000 data=1e mask=0
+TXN ddr_wr_beat beat t=25204000 data=a5a5 mask=0
+TXN wb read t=25608000 addr=400 bte=0 cti=0
+TXN req request t=25609000 addr=400 aux=e data=a5a5001e mask=f we=0
+TXN cq_enq enqueue t=25609000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=25624000 aux=e bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=25624000 aux=e bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=25629000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=25699000 aux=e bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=25699000 aux=e bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=25704000 addr=0 bank=0 cmd=3
+TXN wb write t=25768000 addr=8000100 bte=0 cti=0 data=a5a5001f sel=f
+TXN req request t=25769000 addr=8000100 aux=d data=a5a5001f mask=f we=1
+TXN dp_wr write t=25769000 aux=d data=a5a5001f mask=f
+TXN cq_enq enqueue t=25769000 bank=0 col=80 row=2000 we=1
+TXN sched_deq grant t=25774000 idx=0
+TXN sched_cmd command t=25774000 aux=e bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=25774000 idx=0
+TXN sched_in command t=25774000 aux=e bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=25779000 aux=e
+TXN ddr_cmd command t=25779000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=25799000 data=fdff
+TXN ddr_rd_beat beat t=25804000 data=a585
+TXN wb_rsp read_data t=25819000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=25819000 aux=e data=a585fdff
+TXN sched_cmd command t=25859000 aux=d bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=25859000 aux=d bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=25864000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=25934000 aux=d bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=25934000 aux=d bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=25939000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=26009000 idx=1
+TXN sched_cmd command t=26009000 aux=d bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=26009000 idx=1
+TXN sched_in command t=26009000 aux=d bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=26014000 aux=d
+TXN ddr_cmd command t=26014000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=26029000 data=1f mask=0
+TXN ddr_wr_beat beat t=26034000 data=a5a5 mask=0
+TXN wb read t=26438000 addr=400 bte=0 cti=0
+TXN req request t=26439000 addr=400 aux=f data=a5a5001f mask=f we=0
+TXN cq_enq enqueue t=26439000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=26454000 aux=f bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=26454000 aux=f bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=26459000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=26529000 aux=f bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=26529000 aux=f bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=26534000 addr=0 bank=0 cmd=3
+TXN wb write t=26603000 addr=8000100 bte=0 cti=0 data=a5a50020 sel=f
+TXN req request t=26604000 addr=8000100 aux=e data=a5a50020 mask=f we=1
+TXN sched_deq grant t=26604000 idx=0
+TXN sched_cmd command t=26604000 aux=f bank=0 col=200 row=0 type=2 we=0
+TXN dp_wr write t=26604000 aux=e data=a5a50020 mask=f
+TXN cq_enq enqueue t=26604000 bank=0 col=80 row=2000 we=1
+TXN cq_deq dequeue t=26604000 idx=0
+TXN sched_in command t=26604000 aux=f bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=26609000 aux=f
+TXN ddr_cmd command t=26609000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=26629000 data=fdff
+TXN ddr_rd_beat beat t=26634000 data=a585
+TXN wb_rsp read_data t=26649000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=26649000 aux=f data=a585fdff
+TXN sched_cmd command t=26689000 aux=e bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=26689000 aux=e bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=26694000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=26764000 aux=e bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=26764000 aux=e bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=26769000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=26839000 idx=1
+TXN sched_cmd command t=26839000 aux=e bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=26839000 idx=1
+TXN sched_in command t=26839000 aux=e bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=26844000 aux=e
+TXN ddr_cmd command t=26844000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=26859000 data=20 mask=0
+TXN ddr_wr_beat beat t=26864000 data=a5a5 mask=0
+TXN wb read t=27268000 addr=400 bte=0 cti=0
+TXN req request t=27269000 addr=400 aux=0 data=a5a50020 mask=f we=0
+TXN cq_enq enqueue t=27269000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=27284000 aux=0 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=27284000 aux=0 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=27289000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=27359000 aux=0 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=27359000 aux=0 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=27364000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=27434000 idx=0
+TXN sched_cmd command t=27434000 aux=0 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=27434000 idx=0
+TXN sched_in command t=27434000 aux=0 bank=0 col=200 row=0 type=2 we=0
+TXN wb write t=27438000 addr=8000100 bte=0 cti=0 data=a5a50021 sel=f
+TXN req request t=27439000 addr=8000100 aux=f data=a5a50021 mask=f we=1
+TXN dp_wr write t=27439000 aux=f data=a5a50021 mask=f
+TXN dp_cmd read t=27439000 aux=0
+TXN cq_enq enqueue t=27439000 bank=0 col=80 row=2000 we=1
+TXN ddr_cmd command t=27439000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=27459000 data=fdff
+TXN ddr_rd_beat beat t=27464000 data=a585
+TXN wb_rsp read_data t=27479000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=27479000 aux=0 data=a585fdff
+TXN sched_cmd command t=27519000 aux=f bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=27519000 aux=f bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=27524000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=27594000 aux=f bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=27594000 aux=f bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=27599000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=27669000 idx=0
+TXN sched_cmd command t=27669000 aux=f bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=27669000 idx=0
+TXN sched_in command t=27669000 aux=f bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=27674000 aux=f
+TXN ddr_cmd command t=27674000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=27689000 data=21 mask=0
+TXN ddr_wr_beat beat t=27694000 data=a5a5 mask=0
+TXN wb read t=28098000 addr=400 bte=0 cti=0
+TXN req request t=28099000 addr=400 aux=1 data=a5a50021 mask=f we=0
+TXN cq_enq enqueue t=28099000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=28114000 aux=1 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=28114000 aux=1 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=28119000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=28189000 aux=1 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=28189000 aux=1 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=28194000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=28264000 idx=0
+TXN sched_cmd command t=28264000 aux=1 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=28264000 idx=0
+TXN sched_in command t=28264000 aux=1 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=28269000 aux=1
+TXN ddr_cmd command t=28269000 addr=200 bank=0 cmd=5
+TXN wb write t=28273000 addr=8000100 bte=0 cti=0 data=a5a50022 sel=f
+TXN req request t=28274000 addr=8000100 aux=0 data=a5a50022 mask=f we=1
+TXN dp_wr write t=28274000 aux=0 data=a5a50022 mask=f
+TXN cq_enq enqueue t=28274000 bank=0 col=80 row=2000 we=1
+TXN ddr_rd_beat beat t=28289000 data=fdff
+TXN ddr_rd_beat beat t=28294000 data=a585
+TXN wb_rsp read_data t=28309000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=28309000 aux=1 data=a585fdff
+TXN sched_cmd command t=28349000 aux=0 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=28349000 aux=0 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=28354000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=28424000 aux=0 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=28424000 aux=0 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=28429000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=28499000 idx=0
+TXN sched_cmd command t=28499000 aux=0 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=28499000 idx=0
+TXN sched_in command t=28499000 aux=0 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=28504000 aux=0
+TXN ddr_cmd command t=28504000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=28519000 data=22 mask=0
+TXN ddr_wr_beat beat t=28524000 data=a5a5 mask=0
+TXN wb read t=28928000 addr=400 bte=0 cti=0
+TXN req request t=28929000 addr=400 aux=2 data=a5a50022 mask=f we=0
+TXN cq_enq enqueue t=28929000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=28944000 aux=2 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=28944000 aux=2 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=28949000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=29019000 aux=2 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=29019000 aux=2 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=29024000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=29094000 idx=0
+TXN sched_cmd command t=29094000 aux=2 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=29094000 idx=0
+TXN sched_in command t=29094000 aux=2 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=29099000 aux=2
+TXN ddr_cmd command t=29099000 addr=200 bank=0 cmd=5
+TXN wb write t=29108000 addr=8000100 bte=0 cti=0 data=a5a50023 sel=f
+TXN req request t=29109000 addr=8000100 aux=1 data=a5a50023 mask=f we=1
+TXN dp_wr write t=29109000 aux=1 data=a5a50023 mask=f
+TXN cq_enq enqueue t=29109000 bank=0 col=80 row=2000 we=1
+TXN ddr_rd_beat beat t=29119000 data=fdff
+TXN ddr_rd_beat beat t=29124000 data=a585
+TXN wb_rsp read_data t=29139000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=29139000 aux=2 data=a585fdff
+TXN sched_cmd command t=29179000 aux=1 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=29179000 aux=1 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=29184000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=29254000 aux=1 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=29254000 aux=1 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=29259000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=29329000 idx=0
+TXN sched_cmd command t=29329000 aux=1 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=29329000 idx=0
+TXN sched_in command t=29329000 aux=1 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=29334000 aux=1
+TXN ddr_cmd command t=29334000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=29349000 data=23 mask=0
+TXN ddr_wr_beat beat t=29354000 data=a5a5 mask=0
+TXN wb read t=29758000 addr=400 bte=0 cti=0
+TXN req request t=29759000 addr=400 aux=3 data=a5a50023 mask=f we=0
+TXN cq_enq enqueue t=29759000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=29774000 aux=3 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=29774000 aux=3 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=29779000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=29849000 aux=3 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=29849000 aux=3 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=29854000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=29924000 idx=0
+TXN sched_cmd command t=29924000 aux=3 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=29924000 idx=0
+TXN sched_in command t=29924000 aux=3 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=29929000 aux=3
+TXN ddr_cmd command t=29929000 addr=200 bank=0 cmd=5
+TXN wb write t=29943000 addr=8000100 bte=0 cti=0 data=a5a50024 sel=f
+TXN req request t=29944000 addr=8000100 aux=2 data=a5a50024 mask=f we=1
+TXN dp_wr write t=29944000 aux=2 data=a5a50024 mask=f
+TXN cq_enq enqueue t=29944000 bank=0 col=80 row=2000 we=1
+TXN ddr_rd_beat beat t=29949000 data=fdff
+TXN ddr_rd_beat beat t=29954000 data=a585
+TXN wb_rsp read_data t=29969000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=29969000 aux=3 data=a585fdff
+TXN sched_cmd command t=30009000 aux=2 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=30009000 aux=2 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=30014000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=30084000 aux=2 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=30084000 aux=2 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=30089000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=30159000 idx=0
+TXN sched_cmd command t=30159000 aux=2 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=30159000 idx=0
+TXN sched_in command t=30159000 aux=2 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=30164000 aux=2
+TXN ddr_cmd command t=30164000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=30179000 data=24 mask=0
+TXN ddr_wr_beat beat t=30184000 data=a5a5 mask=0
+TXN wb read t=30588000 addr=400 bte=0 cti=0
+TXN req request t=30589000 addr=400 aux=4 data=a5a50024 mask=f we=0
+TXN cq_enq enqueue t=30589000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=30604000 aux=4 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=30604000 aux=4 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=30609000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=30679000 aux=4 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=30679000 aux=4 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=30684000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=30754000 idx=0
+TXN sched_cmd command t=30754000 aux=4 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=30754000 idx=0
+TXN sched_in command t=30754000 aux=4 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=30759000 aux=4
+TXN ddr_cmd command t=30759000 addr=200 bank=0 cmd=5
+TXN wb write t=30778000 addr=8000100 bte=0 cti=0 data=a5a50025 sel=f
+TXN req request t=30779000 addr=8000100 aux=3 data=a5a50025 mask=f we=1
+TXN dp_wr write t=30779000 aux=3 data=a5a50025 mask=f
+TXN ddr_rd_beat beat t=30779000 data=fdff
+TXN cq_enq enqueue t=30779000 bank=0 col=80 row=2000 we=1
+TXN ddr_rd_beat beat t=30784000 data=a585
+TXN wb_rsp read_data t=30799000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=30799000 aux=4 data=a585fdff
+TXN sched_cmd command t=30839000 aux=3 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=30839000 aux=3 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=30844000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=30914000 aux=3 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=30914000 aux=3 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=30919000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=30989000 idx=0
+TXN sched_cmd command t=30989000 aux=3 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=30989000 idx=0
+TXN sched_in command t=30989000 aux=3 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=30994000 aux=3
+TXN ddr_cmd command t=30994000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=31009000 data=25 mask=0
+TXN ddr_wr_beat beat t=31014000 data=a5a5 mask=0
+TXN wb read t=31418000 addr=400 bte=0 cti=0
+TXN req request t=31419000 addr=400 aux=5 data=a5a50025 mask=f we=0
+TXN cq_enq enqueue t=31419000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=31434000 aux=5 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=31434000 aux=5 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=31439000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=31509000 aux=5 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=31509000 aux=5 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=31514000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=31584000 idx=0
+TXN sched_cmd command t=31584000 aux=5 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=31584000 idx=0
+TXN sched_in command t=31584000 aux=5 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=31589000 aux=5
+TXN ddr_cmd command t=31589000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=31609000 data=fdff
+TXN wb write t=31613000 addr=8000100 bte=0 cti=0 data=a5a50026 sel=f
+TXN req request t=31614000 addr=8000100 aux=4 data=a5a50026 mask=f we=1
+TXN dp_wr write t=31614000 aux=4 data=a5a50026 mask=f
+TXN ddr_rd_beat beat t=31614000 data=a585
+TXN cq_enq enqueue t=31614000 bank=0 col=80 row=2000 we=1
+TXN wb_rsp read_data t=31629000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=31629000 aux=5 data=a585fdff
+TXN sched_cmd command t=31669000 aux=4 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=31669000 aux=4 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=31674000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=31744000 aux=4 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=31744000 aux=4 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=31749000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=31819000 idx=0
+TXN sched_cmd command t=31819000 aux=4 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=31819000 idx=0
+TXN sched_in command t=31819000 aux=4 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=31824000 aux=4
+TXN ddr_cmd command t=31824000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=31839000 data=26 mask=0
+TXN ddr_wr_beat beat t=31844000 data=a5a5 mask=0
+TXN wb read t=32248000 addr=400 bte=0 cti=0
+TXN req request t=32249000 addr=400 aux=6 data=a5a50026 mask=f we=0
+TXN cq_enq enqueue t=32249000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=32264000 aux=6 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=32264000 aux=6 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=32269000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=32339000 aux=6 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=32339000 aux=6 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=32344000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=32414000 idx=0
+TXN sched_cmd command t=32414000 aux=6 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=32414000 idx=0
+TXN sched_in command t=32414000 aux=6 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=32419000 aux=6
+TXN ddr_cmd command t=32419000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=32439000 data=fdff
+TXN ddr_rd_beat beat t=32444000 data=a585
+TXN wb write t=32448000 addr=8000100 bte=0 cti=0 data=a5a50027 sel=f
+TXN req request t=32449000 addr=8000100 aux=5 data=a5a50027 mask=f we=1
+TXN dp_wr write t=32449000 aux=5 data=a5a50027 mask=f
+TXN cq_enq enqueue t=32449000 bank=0 col=80 row=2000 we=1
+TXN wb_rsp read_data t=32459000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=32459000 aux=6 data=a585fdff
+TXN sched_cmd command t=32499000 aux=5 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=32499000 aux=5 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=32504000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=32574000 aux=5 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=32574000 aux=5 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=32579000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=32649000 idx=0
+TXN sched_cmd command t=32649000 aux=5 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=32649000 idx=0
+TXN sched_in command t=32649000 aux=5 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=32654000 aux=5
+TXN ddr_cmd command t=32654000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=32669000 data=27 mask=0
+TXN ddr_wr_beat beat t=32674000 data=a5a5 mask=0
+TXN wb read t=33078000 addr=400 bte=0 cti=0
+TXN req request t=33079000 addr=400 aux=7 data=a5a50027 mask=f we=0
+TXN cq_enq enqueue t=33079000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=33094000 aux=7 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=33094000 aux=7 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=33099000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=33169000 aux=7 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=33169000 aux=7 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=33174000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=33244000 idx=0
+TXN sched_cmd command t=33244000 aux=7 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=33244000 idx=0
+TXN sched_in command t=33244000 aux=7 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=33249000 aux=7
+TXN ddr_cmd command t=33249000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=33269000 data=fdff
+TXN ddr_rd_beat beat t=33274000 data=a585
+TXN wb write t=33283000 addr=8000100 bte=0 cti=0 data=a5a50028 sel=f
+TXN req request t=33284000 addr=8000100 aux=6 data=a5a50028 mask=f we=1
+TXN dp_wr write t=33284000 aux=6 data=a5a50028 mask=f
+TXN cq_enq enqueue t=33284000 bank=0 col=80 row=2000 we=1
+TXN wb_rsp read_data t=33289000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=33289000 aux=7 data=a585fdff
+TXN sched_cmd command t=33329000 aux=6 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=33329000 aux=6 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=33334000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=33404000 aux=6 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=33404000 aux=6 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=33409000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=33479000 idx=0
+TXN sched_cmd command t=33479000 aux=6 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=33479000 idx=0
+TXN sched_in command t=33479000 aux=6 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=33484000 aux=6
+TXN ddr_cmd command t=33484000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=33499000 data=28 mask=0
+TXN ddr_wr_beat beat t=33504000 data=a5a5 mask=0
+TXN wb read t=33908000 addr=400 bte=0 cti=0
+TXN req request t=33909000 addr=400 aux=8 data=a5a50028 mask=f we=0
+TXN cq_enq enqueue t=33909000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=33924000 aux=8 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=33924000 aux=8 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=33929000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=33999000 aux=8 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=33999000 aux=8 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=34004000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=34074000 idx=0
+TXN sched_cmd command t=34074000 aux=8 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=34074000 idx=0
+TXN sched_in command t=34074000 aux=8 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=34079000 aux=8
+TXN ddr_cmd command t=34079000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=34099000 data=fdff
+TXN ddr_rd_beat beat t=34104000 data=a585
+TXN wb write t=34118000 addr=8000100 bte=0 cti=0 data=a5a50029 sel=f
+TXN wb_rsp read_data t=34119000 addr=400 data=a585fdff
+TXN req request t=34119000 addr=8000100 aux=7 data=a5a50029 mask=f we=1
+TXN dp_wr write t=34119000 aux=7 data=a5a50029 mask=f
+TXN dp_rd_rsp response t=34119000 aux=8 data=a585fdff
+TXN cq_enq enqueue t=34119000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=34159000 aux=7 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=34159000 aux=7 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=34164000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=34234000 aux=7 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=34234000 aux=7 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=34239000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=34309000 idx=0
+TXN sched_cmd command t=34309000 aux=7 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=34309000 idx=0
+TXN sched_in command t=34309000 aux=7 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=34314000 aux=7
+TXN ddr_cmd command t=34314000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=34329000 data=29 mask=0
+TXN ddr_wr_beat beat t=34334000 data=a5a5 mask=0
+TXN wb read t=34738000 addr=400 bte=0 cti=0
+TXN req request t=34739000 addr=400 aux=9 data=a5a50029 mask=f we=0
+TXN cq_enq enqueue t=34739000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=34754000 aux=9 bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=34754000 aux=9 bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=34759000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=34829000 aux=9 bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=34829000 aux=9 bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=34834000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=34904000 idx=0
+TXN sched_cmd command t=34904000 aux=9 bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=34904000 idx=0
+TXN sched_in command t=34904000 aux=9 bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=34909000 aux=9
+TXN ddr_cmd command t=34909000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=34929000 data=fdff
+TXN ddr_rd_beat beat t=34934000 data=a585
+TXN wb_rsp read_data t=34949000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=34949000 aux=9 data=a585fdff
+TXN wb write t=34953000 addr=8000100 bte=0 cti=0 data=a5a5002a sel=f
+TXN req request t=34954000 addr=8000100 aux=8 data=a5a5002a mask=f we=1
+TXN dp_wr write t=34954000 aux=8 data=a5a5002a mask=f
+TXN cq_enq enqueue t=34954000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=34989000 aux=8 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=34989000 aux=8 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=34994000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=35064000 aux=8 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=35064000 aux=8 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=35069000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=35139000 idx=0
+TXN sched_cmd command t=35139000 aux=8 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=35139000 idx=0
+TXN sched_in command t=35139000 aux=8 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=35144000 aux=8
+TXN ddr_cmd command t=35144000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=35159000 data=2a mask=0
+TXN ddr_wr_beat beat t=35164000 data=a5a5 mask=0
+TXN wb read t=35568000 addr=400 bte=0 cti=0
+TXN req request t=35569000 addr=400 aux=a data=a5a5002a mask=f we=0
+TXN cq_enq enqueue t=35569000 bank=0 col=200 row=0 we=0
+TXN sched_cmd command t=35584000 aux=a bank=0 col=200 row=0 type=4 we=0
+TXN sched_in command t=35584000 aux=a bank=0 col=200 row=0 type=4 we=0
+TXN ddr_cmd command t=35589000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=35659000 aux=a bank=0 col=200 row=0 type=1 we=0
+TXN sched_in command t=35659000 aux=a bank=0 col=200 row=0 type=1 we=0
+TXN ddr_cmd command t=35664000 addr=0 bank=0 cmd=3
+TXN sched_deq grant t=35734000 idx=0
+TXN sched_cmd command t=35734000 aux=a bank=0 col=200 row=0 type=2 we=0
+TXN cq_deq dequeue t=35734000 idx=0
+TXN sched_in command t=35734000 aux=a bank=0 col=200 row=0 type=2 we=0
+TXN dp_cmd read t=35739000 aux=a
+TXN ddr_cmd command t=35739000 addr=200 bank=0 cmd=5
+TXN ddr_rd_beat beat t=35759000 data=fdff
+TXN ddr_rd_beat beat t=35764000 data=a585
+TXN wb_rsp read_data t=35779000 addr=400 data=a585fdff
+TXN dp_rd_rsp response t=35779000 aux=a data=a585fdff
+TXN wb write t=35788000 addr=8000100 bte=0 cti=0 data=a5a5002b sel=f
+TXN req request t=35789000 addr=8000100 aux=9 data=a5a5002b mask=f we=1
+TXN dp_wr write t=35789000 aux=9 data=a5a5002b mask=f
+TXN cq_enq enqueue t=35789000 bank=0 col=80 row=2000 we=1
+TXN sched_cmd command t=35819000 aux=9 bank=0 col=80 row=2000 type=4 we=1
+TXN sched_in command t=35819000 aux=9 bank=0 col=80 row=2000 type=4 we=1
+TXN ddr_cmd command t=35824000 addr=0 bank=0 cmd=2
+TXN sched_cmd command t=35894000 aux=9 bank=0 col=80 row=2000 type=1 we=1
+TXN sched_in command t=35894000 aux=9 bank=0 col=80 row=2000 type=1 we=1
+TXN ddr_cmd command t=35899000 addr=2000 bank=0 cmd=3
+TXN sched_deq grant t=35969000 idx=0
+TXN sched_cmd command t=35969000 aux=9 bank=0 col=80 row=2000 type=3 we=1
+TXN cq_deq dequeue t=35969000 idx=0
+TXN sched_in command t=35969000 aux=9 bank=0 col=80 row=2000 type=3 we=1
+TXN dp_cmd write t=35974000 aux=9
+TXN ddr_cmd command t=35974000 addr=80 bank=0 cmd=4
+TXN ddr_wr_beat beat t=35989000 data=2b mask=0
+TXN ddr_wr_beat beat t=35994000 data=a5a5 mask=0
+HARNESS_DONE
+Simulation complete via $finish(1) at time 37972500 PS + 0
+./chain_harness.sv:460     $finish;
+xcelium> exit
+xmsim: *W,CGDEFN: Default name "bank_tracker_fcov#(32'h00000001).cg_scheduler_inst" will be generated for covergroup instance "chain_harness.u_bank_tracker.u_bank_tracker_fcov.cg_scheduler_inst@3_1" as the name of the covergroup instance is not specified explicitly: ./bank_tracker_fcov.sv, 34.
+xmsim: *W,CGDEFN: Default name "cmd_gen_coverage.cg_timing_inst" will be generated for covergroup instance "chain_harness.u_cmd_gen.u_cmd_gen_cov.cg_timing_inst@4_1" as the name of the covergroup instance is not specified explicitly: ./cmd_gen_coverage.sv, 378.
+xmsim: *W,CGDEFN: Default name "cmd_queue_fcov#(32'h00000001).cg_cmd_queue_inst" will be generated for covergroup instance "chain_harness.u_cmd_queue.u_cmd_queue_fcov.cg_cmd_queue_inst@5_1" as the name of the covergroup instance is not specified explicitly: ./cmd_queue_fcov.sv, 27.
+xmsim: *W,CGDEFN: Default name "config_regs_fcov#(32'h00000001).cg_csr_access_inst" will be generated for covergroup instance "chain_harness.u_config_regs.u_config_regs_fcov.cg_csr_access_inst@6_1" as the name of the covergroup instance is not specified explicitly: ./config_regs_fcov.sv, 120.
+xmsim: *W,CGDEFN: Default name "config_regs_fcov#(32'h00000001).cg_config_regs_inst" will be generated for covergroup instance "chain_harness.u_config_regs.u_config_regs_fcov.cg_config_regs_inst@7_1" as the name of the covergroup instance is not specified explicitly: ./config_regs_fcov.sv, 132.
+xmsim: *W,CGDEFN: Default name "data_path#(32'h00000020,32'h00000010,32'h00000002,32'h00000004,32'h00000004,32'h00000008,32'h00000004,32'h00000002,32'h00000002,32'h00000010,32'h00000004,32'h00000003,32'h00000002,2).cg_inst" will be generated for covergroup instance "chain_harness.u_data_path.cg_inst@8_1" as the name of the covergroup instance is not specified explicitly: ./data_path.sv, 860.
+xmsim: *W,CGDEFN: Default name "data_path_fcov#(32'h00000001).cg_data_path_inst" will be generated for covergroup instance "chain_harness.u_data_path.u_data_path_fcov.cg_data_path_inst@9_1" as the name of the covergroup instance is not specified explicitly: ./data_path_fcov.sv, 34.
+xmsim: *W,CGDEFN: Default name "refresh_ctrl_fcov#(32'h00000001).cg_refresh_inst" will be generated for covergroup instance "chain_harness.u_refresh_ctrl.u_refresh_ctrl_fcov.cg_refresh_inst@10_1" as the name of the covergroup instance is not specified explicitly: ./refresh_ctrl_fcov.sv, 29.
+xmsim: *W,CGDEFN: Default name "scheduler_fcov#(32'h00000001).cg_refresh_inst" will be generated for covergroup instance "chain_harness.u_scheduler.u_scheduler_fcov.cg_refresh_inst@11_1" as the name of the covergroup instance is not specified explicitly: ./scheduler_fcov.sv, 31.
+xmsim: *W,CGDEFN: Default name "scheduler_fcov#(32'h00000001).cg_scheduling_inst" will be generated for covergroup instance "chain_harness.u_scheduler.u_scheduler_fcov.cg_scheduling_inst@12_1" as the name of the covergroup instance is not specified explicitly: ./scheduler_fcov.sv, 53.
+xmsim: *W,CGDEFN: Default name "wb_port#(32'h00000020,32'h0000001d,32'h00000004,32'h00000004,32'h00000008,32'h00000010,32'h00000004,32'h00000010,32'h00000004,32'h00000004,32'h00000010,32'h00000020,32'h00000005,3'h0,3'h1,3'h2,3'h7,2'h0,4).cg_inst" will be generated for covergroup instance "chain_harness.u_wb_port.cg_inst@13_1" as the name of the covergroup instance is not specified explicitly: ./wb_port.sv, 561.
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  chain_harness(chain_harness)
+  scope    :  scope
+  testname :  path_23_host_ack_collision
+  Coverage database dumped with the set_code_fine_grained_merging command during elaboration.
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_0f8a56ca_256ca512.ucm
+  data               :  ./cov_work/scope/path_23_host_ack_collision/icc_0f8a56ca_256ca512.ucd
+TOOL:	xrun	24.03-s013: Exiting on Nov 19, 2026 at 11:17:30 CST  (total: 00:00:03)

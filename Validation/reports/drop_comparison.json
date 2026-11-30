@@ -1,15 +1,15 @@
 {
   "$schema": "validation-drop-comparison/1",
   "a": {
-    "dir": "Validation/reports/drops/8d6ddc513376",
-    "drop_head": "8d6ddc513376"
+    "dir": "Validation/reports/drops/40aa0a2b8233",
+    "drop_head": "40aa0a2b8233"
   },
   "b": {
-    "dir": "runs/golden_full/validation/reports",
-    "drop_head": "47b02c451dd9"
+    "dir": "runs/demo_live/validation/reports",
+    "drop_head": "d43f453598f3"
   },
   "strict": false,
-  "generated_utc": "2026-11-16T01:36:36.060646Z",
+  "generated_utc": "2026-11-19T18:14:20.341170Z",
   "rows": [
     {
       "path": "path_01_write_cmd",
@@ -97,23 +97,13 @@
     },
     {
       "path": "path_07_backpressure",
-      "kind": "changed",
+      "kind": "same",
       "new": {},
       "gone": {},
       "grew": {},
       "shrank": {},
-      "matched_down": {
-        "matched:wb_port": [
-          367,
-          366
-        ]
-      },
-      "matched_up": {
-        "matched:addr_decoder": [
-          249,
-          250
-        ]
-      },
+      "matched_down": {},
+      "matched_up": {},
       "verdict": [
         "pass",
         "pass"

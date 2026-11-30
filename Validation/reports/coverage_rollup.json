@@ -1,6 +1,6 @@
 {
   "$schema": "validation-coverage-rollup/1",
-  "generated_utc": "2026-11-16T01:36:17.271119+00:00",
+  "generated_utc": "2026-11-19T18:14:05.308957+00:00",
   "spec_revision": "golden_ddr3_1600k_x8_2lane_1rank",
   "vplan_items": 45,
   "coverpoints_measured": 66,

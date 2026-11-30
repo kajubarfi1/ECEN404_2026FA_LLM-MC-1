@@ -1,0 +1,88 @@
+{
+  "$schema": "validation-path-run/1",
+  "path": "path_17_full_boot",
+  "strategy": "composed",
+  "verdict": "pass",
+  "timestamp": "2026-11-19T11:49:01.683847",
+  "blocks": [
+    "calibration",
+    "config_regs",
+    "init_fsm"
+  ],
+  "sequence": "Validation/sequences/generated/path_17_full_boot_seed1.json",
+  "stimulus_generator": "status_poll",
+  "autonomous": false,
+  "window_cycles": 64,
+  "coverage_collected": true,
+  "rtl_drop": {
+    "git_head": "40aa0a2b8233",
+    "drop_id": "40aa0a2b8233",
+    "design_id": "e8568a2a64f9",
+    "blocks_used": [
+      "calibration",
+      "config_regs",
+      "init_fsm"
+    ],
+    "validated_at": "fdfa842",
+    "frontend_commits": {
+      "calibration": "fdfa8427d77087116b6f8cdeab6ca4c3a7f74b79",
+      "config_regs": "fdfa8427d77087116b6f8cdeab6ca4c3a7f74b79",
+      "init_fsm": "fdfa8427d77087116b6f8cdeab6ca4c3a7f74b79"
+    },
+    "roots": [
+      "runs/demo_live/drop"
+    ],
+    "blocks": {
+      "calibration": {
+        "rtl": "runs/demo_live/drop/PHASE2RTL/calibration.sv",
+        "manifest": "runs/demo_live/drop/PHASE2RTL/calibration_manifest.json",
+        "spec_revision": "golden_ddr3_1600k_x8_2lane_1rank"
+      },
+      "config_regs": {
+        "rtl": "runs/demo_live/drop/PHASE1RTL/config_regs.sv",
+        "manifest": "runs/demo_live/drop/PHASE1RTL/config_regs_manifest.json",
+        "spec_revision": "golden_ddr3_1600k_x8_2lane_1rank"
+      },
+      "init_fsm": {
+        "rtl": "runs/demo_live/drop/PHASE1RTL/init_fsm.sv",
+        "manifest": "runs/demo_live/drop/PHASE1RTL/init_fsm_manifest.json",
+        "spec_revision": "golden_ddr3_1600k_x8_2lane_1rank"
+      }
+    },
+    "shipped_spec": {
+      "path": "runs/demo_live/drop/generated_spec.json",
+      "revision": "golden_ddr3_1600k_x8_2lane_1rank"
+    },
+    "netlists": {}
+  },
+  "stages": [
+    {
+      "stage": "init_fsm",
+      "kind": "autonomous",
+      "model": null,
+      "scope": "init_fsm",
+      "verdict": "sva",
+      "note": "time-driven stage; pacing owned by SVA; no assertion fired"
+    },
+    {
+      "stage": "calibration",
+      "kind": "autonomous",
+      "model": null,
+      "scope": "calibration",
+      "verdict": "sva",
+      "note": "time-driven stage; pacing owned by SVA; no assertion fired"
+    },
+    {
+      "stage": "config_regs",
+      "kind": "exact",
+      "model": "/Users/jacob/Capstone/ecen403-llm-mc-1/Validation/predictors/config_regs_predictor.py",
+      "scope": "config_regs",
+      "verdict": "pass",
+      "summary": "scope=config_regs  strategy=exact  status=pass  matched=180/180  (180 output transaction(s) matched)",
+      "detail": [],
+      "rule_counts": {}
+    }
+  ],
+  "log": "runs/demo_live/validation/reports/path_17_full_boot_sim.log",
+  "observed_trace": "runs/demo_live/validation/reports/path_17_full_boot_observed.jsonl"
+}

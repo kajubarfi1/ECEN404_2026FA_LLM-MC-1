@@ -23,7 +23,7 @@
 |    A: Reset behavior            B: Single write data path            |
 |    C: Single read data path     D: BL8 burst write                   |
 |    E: BL8 burst read            F: Write mask (DM) propagation       |
-|    G: Aux tag passthrough       H: Back-to-back / pipeline           |
+|    G: Aux tag passthrough       H: Back-to-back / pipeline            |
 |                                                                      |
 |  Validation checks: DP-001 through DP-015                           |
 +======================================================================+
@@ -530,10 +530,32 @@ class DataPathGenerator:
         L(f"    // bypass path fetches by this cycle's cmd_aux; the queued and")
         L(f"    // chained paths fetch by the pending-queue head's own tag.")
         L(f"    // wr_bypass requires wr_pend_empty, so it is mutually exclusive")
-        L(f"    // with both other pop paths.")
+        L(f"    // with both other pop paths. Still needed below (unchanged) for")
+        L(f"    // the wr_buf_valid clear, which genuinely needs the INDEX, not")
+        L(f"    // just a match flag.")
         L(f"    wire [FIFO_PTR_W-1:0] wr_pop_idx = wr_bypass")
         L(f"        ? cmd_aux[FIFO_PTR_W-1:0]")
         L(f"        : wr_pend_aux[wr_pend_rptr[FIFO_PTR_W-1:0]][FIFO_PTR_W-1:0];")
+        L(f"")
+        L(f"    // wr_pop_idx_matches_data_aux: compare-then-select, not")
+        L(f"    // select-then-compare (TIMING/wb_port_wb_stall_o, Validation,")
+        L(f"    // this drop). wr_slot_busy sits directly on wr_data_ready's")
+        L(f"    // output path (which drives wb_port's wb_stall_o), and the old")
+        L(f"    // code selected wr_pop_idx with wr_bypass FIRST and then")
+        L(f"    // compared the result to wr_data_aux -- a mux in series ahead of")
+        L(f"    // a compare, exactly the \"mux-then-compare on the output path\"")
+        L(f"    // shape Backend already flagged as the single worst-penalized")
+        L(f"    // endpoint on the chip the first time it showed up (2026-11-02,")
+        L(f"    // see wr_head_due_r above), just recurring here unfixed. Compare")
+        L(f"    // BOTH candidates against wr_data_aux in parallel -- each compare")
+        L(f"    // depends only on signals already available independent of")
+        L(f"    // wr_bypass -- and let wr_bypass select between the two already-")
+        L(f"    // computed booleans instead of selecting an index and then")
+        L(f"    // comparing it. Mathematically identical to the old")
+        L(f"    // `wr_pop_idx == wr_data_aux`; one serial logic level shorter.")
+        L(f"    wire wr_pop_idx_matches_data_aux = wr_bypass")
+        L(f"        ? (cmd_aux[FIFO_PTR_W-1:0] == wr_data_aux[FIFO_PTR_W-1:0])")
+        L(f"        : (wr_pend_aux[wr_pend_rptr[FIFO_PTR_W-1:0]][FIFO_PTR_W-1:0] == wr_data_aux[FIFO_PTR_W-1:0]);")
         L(f"")
         L(f"    // Per-slot check, not only occupancy (Validation addendum 19,")
         L(f"    // 2026-11-09, ADDRORDER/..._TAG_REUSE): wr_buf is addressed by the")
@@ -553,7 +575,7 @@ class DataPathGenerator:
         L(f"    logic wr_slot_busy;")
         L(f"    always_comb")
         L(f"        wr_slot_busy = wr_buf_valid[wr_data_aux[FIFO_PTR_W-1:0]] &&")
-        L(f"                       !(wr_pop_this_cycle && (wr_pop_idx == wr_data_aux[FIFO_PTR_W-1:0]));")
+        L(f"                       !(wr_pop_this_cycle && wr_pop_idx_matches_data_aux);")
         L(f"    assign wr_data_ready = (~wr_full || wr_pop_this_cycle) && !wr_slot_busy;")
         L(f"")
         L(f"    // wr_head_due_r's own update -- one cycle behind wr_pop_this_cycle")
@@ -1031,7 +1053,7 @@ class DataPathGenerator:
         L(f"    property p_wr_slot_not_overwritten;")
         L(f"        @(posedge clk) disable iff (!rst_n)")
         L(f"        (wr_data_valid && wr_data_ready) |-> (!wr_buf_valid[wr_data_aux[FIFO_PTR_W-1:0]] ||")
-        L(f"            (wr_pop_this_cycle && (wr_pop_idx == wr_data_aux[FIFO_PTR_W-1:0])));")
+        L(f"            (wr_pop_this_cycle && wr_pop_idx_matches_data_aux));")
         L(f"    endproperty")
         L(f"    assert property (p_wr_slot_not_overwritten)")
         L(f"        else $error(\"[DP-016] write word pushed over an unissued write's slot\");")
